@@ -27,7 +27,7 @@ import androidx.work.WorkManager
 import androidx.work.WorkerParameters
 import androidx.datastore.preferences.core.edit
 import com.dd3boh.outertune.MainActivity
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.constants.BackgroundCheckHoursKey
 import com.dd3boh.outertune.constants.LastNotifiedPollIdKey
 import com.dd3boh.outertune.constants.LastNotifiedUpdateCodeKey

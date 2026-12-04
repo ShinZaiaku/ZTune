@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        **Please open one of these if anything reads badly.** Most of InterTune's translations were
+        **Please open one of these if anything reads badly.** Most of ZTune's translations were
         not written by native speakers, and a translation that is merely grammatical can still be
         the wrong word for what a button does. Nobody minds being corrected, and a one line report
         is genuinely useful. You do not need to know how to code, and you do not need to open a

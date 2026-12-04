@@ -43,7 +43,7 @@ object BetterLyricsProvider : LyricsProvider {
     override suspend fun getLyrics(query: LyricsQuery): Result<String> = withContext(Dispatchers.IO) {
         runCatching {
             val address = BetterLyrics.address(query.searchTitle, query.artists.firstOrNull() ?: query.artist, query.duration, query.album)
-            val request = Request.Builder().url(address).header("Accept", "application/json").header("User-Agent", "InterTune").build()
+            val request = Request.Builder().url(address).header("Accept", "application/json").header("User-Agent", "ZTune").build()
             client.newCall(request).execute().use { response ->
                 when (response.code) {
                     200 -> BetterLyrics.ttmlOf(response.body?.string().orEmpty()) ?: throw NoSuchElementException("Better Lyrics has no lyrics for this song")

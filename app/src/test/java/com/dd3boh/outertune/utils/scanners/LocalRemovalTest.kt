@@ -52,7 +52,7 @@ class LocalRemovalTest {
         // Not the phone's own storage under another name, nor the app's own files.
         assertNull(LocalRemoval.documentId("/storage/emulated/10/Music", phone))
         assertNull(LocalRemoval.documentId("/storage/self/primary/Music", phone))
-        assertNull(LocalRemoval.documentId("/data/user/0/dev.skye.intertune/files/a.mp3", phone))
+        assertNull(LocalRemoval.documentId("/data/user/0/dev.ztune.app/files/a.mp3", phone))
     }
 
     @Test

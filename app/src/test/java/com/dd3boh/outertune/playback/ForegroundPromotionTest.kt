@@ -27,7 +27,7 @@ class ForegroundPromotionTest {
 
     /** What startForeground throws for an app in the background (the subclass is an IllegalStateException). */
     private fun refused(): Nothing =
-        throw IllegalStateException("Service.startForeground() not allowed due to mAllowStartForeground false: service dev.skye.intertune/com.dd3boh.outertune.playback.ExoDownloadService")
+        throw IllegalStateException("Service.startForeground() not allowed due to mAllowStartForeground false: service dev.ztune.app/com.dd3boh.outertune.playback.ExoDownloadService")
 
     @Test
     fun `the exception Android throws is the one that is caught`() {

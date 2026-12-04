@@ -6,6 +6,8 @@
 
 package com.dd3boh.outertune.utils
 
+import dev.ztune.app.R
+
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotEquals
 import org.junit.Assert.assertTrue

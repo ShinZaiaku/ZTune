@@ -23,7 +23,7 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.dp
 import com.dd3boh.outertune.LocalDatabase
 import com.dd3boh.outertune.LocalPlayerConnection
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.db.entities.ArtistEntity
 import com.dd3boh.outertune.models.AiFilter
 import com.dd3boh.outertune.playback.queues.YouTubeQueue

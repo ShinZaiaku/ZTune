@@ -9,7 +9,7 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "OuterTune"
+rootProject.name = "ZTune"
 include(":app")
 include(":innertube")
 include(":sabr")

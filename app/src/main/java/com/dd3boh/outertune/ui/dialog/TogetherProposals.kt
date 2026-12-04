@@ -71,7 +71,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import coil3.compose.AsyncImage
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.playback.PlayerConnection
 import com.dd3boh.outertune.together.TogetherSession
 import kotlinx.coroutines.delay

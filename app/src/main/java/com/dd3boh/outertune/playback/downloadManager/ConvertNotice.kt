@@ -12,7 +12,7 @@ import android.content.Context
 import androidx.core.app.NotificationCompat
 import androidx.core.app.NotificationManagerCompat
 import androidx.media3.common.util.NotificationUtil
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.constants.DownloadFormat
 import com.dd3boh.outertune.playback.DownloadsShortcut
 import com.dd3boh.outertune.playback.ExoDownloadService

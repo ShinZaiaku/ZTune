@@ -82,7 +82,7 @@ import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.window.DialogWindowProvider
 import androidx.core.view.WindowCompat
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.utils.PollChecker
 import com.dd3boh.outertune.utils.PollFollowUps
 

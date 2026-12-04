@@ -6,7 +6,7 @@
 
 package com.dd3boh.outertune.ui.screens.settings
 
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test

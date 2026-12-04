@@ -75,7 +75,7 @@ import com.dd3boh.outertune.constants.RecognisePauseOnSpeakerKey
 import com.dd3boh.outertune.recognition.AudioRoute
 import com.dd3boh.outertune.recognition.MicrophoneSettings
 import com.dd3boh.outertune.utils.rememberPreference
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.db.entities.Playlist
 import com.dd3boh.outertune.ui.player.KeepScreenOnController
 import com.dd3boh.outertune.ui.player.KeepScreenOnReason

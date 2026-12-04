@@ -26,7 +26,7 @@ import coil3.annotation.ExperimentalCoilApi
 import coil3.imageLoader
 import com.dd3boh.outertune.LocalBatteryMode
 import com.dd3boh.outertune.LocalPlayerConnection
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.constants.MaxImageCacheSizeKey
 import com.dd3boh.outertune.constants.MaxSongCacheSizeKey
 import com.dd3boh.outertune.playback.BatteryUse

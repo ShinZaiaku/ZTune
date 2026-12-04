@@ -20,7 +20,7 @@ import androidx.compose.material.icons.rounded.MusicNote
 import androidx.compose.material.icons.rounded.Person
 import androidx.compose.runtime.Immutable
 import androidx.compose.ui.graphics.vector.ImageVector
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 
 @Immutable
 sealed class Screens(

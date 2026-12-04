@@ -51,8 +51,8 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.unit.dp
 import androidx.media3.common.PlaybackException
-import com.dd3boh.outertune.BuildConfig
-import com.dd3boh.outertune.R
+import dev.ztune.app.BuildConfig
+import dev.ztune.app.R
 import com.dd3boh.outertune.constants.DEFAULT_PLAYER_BACKGROUND
 import com.dd3boh.outertune.constants.DarkMode
 import com.dd3boh.outertune.constants.DarkModeKey
@@ -266,10 +266,10 @@ fun ThumbnailPlaybackError(
             }
             // The lines about the app and the phone go in as they are. Only the error's own words
             // are given to ErrorText, which would take a version for an address.
-            val report = "InterTune player error\n\n" + systemInfo + "\n" + ErrorText.playerLine(error) +
+            val report = "ZTune player error\n\n" + systemInfo + "\n" + ErrorText.playerLine(error) +
                     "\n\n" + ErrorText.of(error)
             clipboardManager.nativeClipboard.setPrimaryClip(
-                ClipData.newPlainText("InterTune player error", AnnotatedString(report))
+                ClipData.newPlainText("ZTune player error", AnnotatedString(report))
             )
             Toaster.show(context, R.string.copied, Toast.LENGTH_SHORT)
         }

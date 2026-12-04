@@ -18,7 +18,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.Dp
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.constants.RegionNoteDoneKey
 import com.dd3boh.outertune.utils.YouTubeRegion
 import com.dd3boh.outertune.utils.rememberPreference

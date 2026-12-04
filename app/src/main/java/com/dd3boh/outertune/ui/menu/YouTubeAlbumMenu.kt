@@ -34,7 +34,7 @@ import com.dd3boh.outertune.constants.PlayOrigin
 import com.dd3boh.outertune.db.AlbumRows
 import com.dd3boh.outertune.LocalDownloadUtil
 import com.dd3boh.outertune.LocalPlayerConnection
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.extensions.toMediaItem
 import com.dd3boh.outertune.models.MediaMetadata
 import com.dd3boh.outertune.models.toMediaMetadata

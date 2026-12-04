@@ -61,7 +61,7 @@ enum class DownloadsSimpleLook {
 
         private const val PHONE_STORAGE = "/storage/emulated/0/"
 
-        /** A folder as a person names it: "Music/InterTune", without the phone's own start of the path. */
+        /** A folder as a person names it: "Music/ZTune", without the phone's own start of the path. */
         fun folderName(path: String): String =
             path.trimEnd('/').let { if (it.startsWith(PHONE_STORAGE)) it.removePrefix(PHONE_STORAGE) else it }.ifEmpty { path }
 

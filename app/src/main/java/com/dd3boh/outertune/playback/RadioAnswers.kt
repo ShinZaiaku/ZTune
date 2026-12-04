@@ -8,7 +8,7 @@ package com.dd3boh.outertune.playback
 
 import android.os.SystemClock
 import android.util.Log
-import com.dd3boh.outertune.BuildConfig
+import dev.ztune.app.BuildConfig
 import com.dd3boh.outertune.models.ContentFilter
 import com.dd3boh.outertune.utils.NetworkPace
 import com.zionhuang.innertube.YouTube

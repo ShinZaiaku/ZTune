@@ -17,7 +17,7 @@ import android.net.Uri
 import android.os.SystemClock
 import android.provider.BaseColumns
 import android.util.Log
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.playback.AutoArt
 import com.dd3boh.outertune.widget.WidgetEntryPoint
 import dagger.hilt.android.EntryPointAccessors

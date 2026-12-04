@@ -9,6 +9,8 @@
 
 package com.dd3boh.outertune
 
+import dev.ztune.app.BuildConfig
+
 import com.dd3boh.outertune.utils.AppLanguage
 import com.dd3boh.outertune.utils.ArtistCreditRepair
 import android.content.Context
@@ -32,6 +34,7 @@ import android.util.Log
 import android.widget.Toast
 import androidx.media3.common.MediaItem
 import androidx.media3.session.LibraryResult
+import dev.ztune.app.R
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.guava.await
 import androidx.activity.ComponentActivity
@@ -2858,11 +2861,11 @@ class MainActivity : ComponentActivity() {
     }
 
     companion object {
-        const val ACTION_SEARCH = "dev.skye.intertune.action.SEARCH"
-        const val ACTION_SONGS = "dev.skye.intertune.action.SONGS"
-        const val ACTION_ALBUMS = "dev.skye.intertune.action.ALBUMS"
-        const val ACTION_PLAYLISTS = "dev.skye.intertune.action.PLAYLISTS"
-        const val ACTION_PLAY_LIKED = "dev.skye.intertune.action.PLAY_LIKED"
+        const val ACTION_SEARCH = "dev.ztune.app.action.SEARCH"
+        const val ACTION_SONGS = "dev.ztune.app.action.SONGS"
+        const val ACTION_ALBUMS = "dev.ztune.app.action.ALBUMS"
+        const val ACTION_PLAYLISTS = "dev.ztune.app.action.PLAYLISTS"
+        const val ACTION_PLAY_LIKED = "dev.ztune.app.action.PLAY_LIKED"
     }
 }
 

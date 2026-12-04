@@ -7,7 +7,7 @@
 package com.dd3boh.outertune.ui.screens.mix
 
 import android.content.res.Resources
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.mix.edit.How
 import com.dd3boh.outertune.mix.edit.Lane
 import com.dd3boh.outertune.mix.edit.Preset

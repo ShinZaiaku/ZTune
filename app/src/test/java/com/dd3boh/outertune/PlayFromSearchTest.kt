@@ -24,20 +24,20 @@ import javax.xml.parsers.DocumentBuilderFactory
  * intent and the request it hands the media session. What the session then plays needs a device.
  *
  * The filter stays on MainActivity itself: the YouTube links moved to an activity that "Open links
- * in InterTune" can turn off, and a voice request must not go with it (OpenLinksTest).
+ * in ZTune" can turn off, and a voice request must not go with it (OpenLinksTest).
  */
 class PlayFromSearchTest {
 
     private class Filter(val actions: Set<String>, val categories: Set<String>, val data: List<Map<String, String>>)
 
     /** MainActivity's intent filters, as the manifest declares them. */
-    private fun mainActivityFilters(): List<Filter> = filtersOf("activity", ".MainActivity")
+    private fun mainActivityFilters(): List<Filter> = filtersOf("activity", "com.dd3boh.outertune.MainActivity")
 
     /**
      * The filters of the activity that carries the links (OpenLinksTest), which "Open links in
-     * InterTune" turns on and off: the YouTube links are there and no longer on MainActivity.
+     * ZTune" turns on and off: the YouTube links are there and no longer on MainActivity.
      */
-    private fun linkFilters(): List<Filter> = filtersOf("activity", ".OpenLinksActivity")
+    private fun linkFilters(): List<Filter> = filtersOf("activity", "com.dd3boh.outertune.OpenLinksActivity")
 
     private fun filtersOf(tag: String, name: String): List<Filter> {
         val manifest = DocumentBuilderFactory.newInstance().newDocumentBuilder()

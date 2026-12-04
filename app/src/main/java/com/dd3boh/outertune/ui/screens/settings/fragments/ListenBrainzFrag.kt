@@ -43,7 +43,7 @@ import androidx.compose.ui.unit.dp
 import com.dd3boh.listenbrainz.ListenBrainzException
 import com.dd3boh.listenbrainz.models.TokenCheck
 import com.dd3boh.outertune.LocalScrobbler
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.constants.Links
 import com.dd3boh.outertune.constants.ListenBrainzAccountRefusedKey
 import com.dd3boh.outertune.constants.ListenBrainzRefusedAtKey

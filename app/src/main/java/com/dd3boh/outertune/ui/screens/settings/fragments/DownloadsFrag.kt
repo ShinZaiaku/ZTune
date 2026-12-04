@@ -56,7 +56,7 @@ import com.dd3boh.outertune.LocalBatteryMode
 import com.dd3boh.outertune.LocalDownloadUtil
 import com.dd3boh.outertune.LocalPlayerConnection
 import com.dd3boh.outertune.playback.BatteryUse
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.constants.DownloadBitrate
 import com.dd3boh.outertune.constants.DownloadBitrateKey
 import com.dd3boh.outertune.constants.DownloadExtraPathKey

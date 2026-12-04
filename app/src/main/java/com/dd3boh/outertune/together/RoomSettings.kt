@@ -7,7 +7,7 @@
 package com.dd3boh.outertune.together
 
 import android.content.Context
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import kotlinx.serialization.json.JsonElement
 import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.JsonPrimitive

@@ -15,7 +15,7 @@ import android.net.ConnectivityManager
 import android.os.Build
 import android.util.Log
 import androidx.core.content.ContextCompat
-import com.dd3boh.outertune.BuildConfig
+import dev.ztune.app.BuildConfig
 import com.dd3boh.outertune.cast.CastAddress
 import com.dd3boh.outertune.cast.CastFormats
 import com.dd3boh.outertune.cast.CastItem
@@ -45,7 +45,7 @@ import kotlinx.coroutines.withContext
  * with Unreleased.CASTING on, and only the shell can use it: the broadcast needs
  * android.permission.DUMP, which the shell holds and no app can.
  *
- *     adb shell am broadcast -a dev.skye.intertune.preview.CAST_PROBE -p dev.skye.intertune.preview \
+ *     adb shell am broadcast -a dev.ztune.app.preview.CAST_PROBE -p dev.ztune.app.preview \
  *         --es cmd "'cast fcast 10.0.2.2:46899'"
  *
  * The commands:
@@ -161,7 +161,7 @@ class CastProbe(
                     ?: error("Not an address: ${command.substringAfter(' ', "")}")
                 hangUp()
                 val network = CastNetwork.wifi(connectivityManager)?.network
-                val sender = FCastLink.Sender(Build.MODEL, "InterTune", BuildConfig.VERSION_NAME)
+                val sender = FCastLink.Sender(Build.MODEL, "ZTune", BuildConfig.VERSION_NAME)
                 val link = CastLinks.create(device, scope, sender, network)
                 this.link = link
                 watch = scope.launch { link.status.collect(::onStatus) }

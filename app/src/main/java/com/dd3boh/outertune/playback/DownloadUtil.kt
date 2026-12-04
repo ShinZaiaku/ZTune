@@ -29,9 +29,9 @@ import androidx.media3.exoplayer.scheduler.Requirements
 import com.dd3boh.outertune.playback.sabr.SabrOrHttp
 import com.dd3boh.outertune.playback.sabr.SabrOver
 import com.dd3boh.outertune.playback.sabr.SabrStarts
-import com.dd3boh.outertune.BuildConfig
+import dev.ztune.app.BuildConfig
 import com.dd3boh.outertune.constants.Unreleased
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.constants.AudioQuality
 import com.dd3boh.outertune.constants.AudioQualityKey
 import com.dd3boh.outertune.constants.DownloadBitrate

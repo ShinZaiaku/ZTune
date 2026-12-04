@@ -6,7 +6,7 @@
 
 package com.dd3boh.outertune.ui.menu
 
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.ui.screens.playlist.moveAround
 import com.dd3boh.outertune.ui.screens.settings.SETTINGS_INDEX
 import com.dd3boh.outertune.ui.screens.settings.blockedSummary

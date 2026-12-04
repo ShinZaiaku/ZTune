@@ -24,7 +24,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.dd3boh.outertune.LocalNetworkConnected
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 
 /**
  * In place of a page's loading shimmer once its request has failed, which otherwise stays up for

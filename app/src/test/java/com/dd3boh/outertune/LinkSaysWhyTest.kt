@@ -77,6 +77,6 @@ class LinkSaysWhyTest {
                 assertFalse("$folder $name: $text", text.contains('—') || text.contains(';'))
             }
         }
-        assertEquals("InterTune can\\'t play this video. It isn\\'t a song on YouTube Music.", texts("values")["err_invalid_ytm_song"])
+        assertEquals("ZTune can\\'t play this video. It isn\\'t a song on YouTube Music.", texts("values")["err_invalid_ytm_song"])
     }
 }

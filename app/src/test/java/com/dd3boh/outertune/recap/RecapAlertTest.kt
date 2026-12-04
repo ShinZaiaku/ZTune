@@ -103,7 +103,7 @@ class RecapAlertTest {
         // Out as the pop-up has it: the calendar with the early reveal, its season, enough music; and not once the pop-up has shown it.
         assertTrue("RecapCalendar.yearOnShow(today, early)" in alert && "RecapCalendar.onHome(today, early)" in alert && "RecapReader.hasEnough(database, onShow)" in alert)
         assertTrue("val shown = prefs[RecapPopUpShownKey] ?: 0" in alert)
-        assertEquals(com.dd3boh.outertune.R.string.recap_name, ChannelNames.NAMES[RecapAlert.CHANNEL_ID])
+        assertEquals(dev.ztune.app.R.string.recap_name, ChannelNames.NAMES[RecapAlert.CHANNEL_ID])
         // Looked for on the reveal day's morning, and a while after a start of the app; a Recap opened here counts as told; a tap opens it.
         assertTrue("RecapCalendar.revealDay(now.year).atTime(MORNING, 0)" in alert)
         assertTrue("if (post(context, due))" in alert.substringAfter("suspend fun look(").substringBefore("\n    }\n"))

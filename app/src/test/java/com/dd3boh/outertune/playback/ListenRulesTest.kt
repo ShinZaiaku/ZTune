@@ -21,7 +21,7 @@ import org.junit.Test
  */
 class ListenRulesTest {
 
-    private val client = ListenBrainz(ListenBrainz.App("InterTune", "0.13.1", "https://github.com/ItzSkyeYT/InterTune"))
+    private val client = ListenBrainz(ListenBrainz.App("ZTune", "0.13.1", "https://github.com/ShinZaiaku/ZTune"))
 
     private fun song(
         id: String = "dQw4w9WgXcQ",

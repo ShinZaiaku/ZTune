@@ -43,7 +43,7 @@ object FolderNesting {
 
     /**
      * The same check as [isSameOrInside], taking the two folders' document ids directly (such as
-     * "primary:Music/InterTune") instead of tree addresses. For comparing a found file's own
+     * "primary:Music/ZTune") instead of tree addresses. For comparing a found file's own
      * document id, which DocumentsContract.getDocumentId reads correctly from its full uri; a tree
      * address only carries the address it was picked at, never a file found under it.
      */

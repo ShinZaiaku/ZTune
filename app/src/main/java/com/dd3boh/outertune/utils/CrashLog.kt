@@ -8,7 +8,7 @@ package com.dd3boh.outertune.utils
 
 import android.content.Context
 import android.os.Build
-import com.dd3boh.outertune.BuildConfig
+import dev.ztune.app.BuildConfig
 import com.dd3boh.outertune.constants.Unreleased
 import java.io.File
 import java.text.SimpleDateFormat
@@ -18,8 +18,8 @@ import java.util.Locale
 /**
  * Keeps the last crash on the phone so the next launch can offer to report it.
  *
- * InterTune has no crash reporting service and never will, so a crash on a device nobody here owns
- * used to be invisible: the person saw "InterTune keeps stopping" and gave up. Now the stack trace
+ * ZTune has no crash reporting service and never will, so a crash on a device nobody here owns
+ * used to be invisible: the person saw "ZTune keeps stopping" and gave up. Now the stack trace
  * is written to a file in the app's own storage and nothing else. It leaves the phone only if the
  * person copies it or opens the prefilled GitHub issue themselves, and it goes without the network
  * addresses a connection that failed names: see [ErrorText].
@@ -72,7 +72,7 @@ object CrashLog {
     }.getOrNull()
 
     private fun report(context: Context, thread: Thread, throwable: Throwable): String = buildString {
-        appendLine("InterTune ${BuildConfig.VERSION_NAME} (${BuildConfig.VERSION_CODE}, ${BuildConfig.FLAVOR} ${BuildConfig.BUILD_TYPE})")
+        appendLine("ZTune ${BuildConfig.VERSION_NAME} (${BuildConfig.VERSION_CODE}, ${BuildConfig.FLAVOR} ${BuildConfig.BUILD_TYPE})")
         appendLine("Android ${Build.VERSION.RELEASE} (API ${Build.VERSION.SDK_INT}), ${Build.MANUFACTURER} ${Build.MODEL}")
         appendLine("Installed from: ${context.installedFrom()}")
         appendLine("ABIs: ${Build.SUPPORTED_ABIS.joinToString()}")

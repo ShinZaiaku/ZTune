@@ -21,7 +21,7 @@ import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.dd3boh.outertune.LocalDownloadUtil
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.constants.Unreleased
 import com.dd3boh.outertune.playback.DownloadCopiesCleanup.State
 import com.dd3boh.outertune.utils.formatFileSize

@@ -538,7 +538,7 @@ private fun DrawScope.wax(ms: Long, e: Envelope, kit: SealKit) {
 internal fun DrawScope.waxSeal(centre: Offset, r: Float, path: Path, alpha: Float = 1f) {
     blobPath(path, centre, r * 0.94f)
     translate(0f, 2.dp.toPx()) { drawPath(path, RecapInk.Shade.copy(alpha = 0.25f * alpha)) }
-    drawPath(path, RecapRed.copy(alpha = alpha))
+    drawPath(path, RecapPurple.copy(alpha = alpha))
     val inner = r * 0.64f
     drawCircle(WAX_DEEP.copy(alpha = alpha), inner, centre)
     val corner = centre - Offset(inner, inner)

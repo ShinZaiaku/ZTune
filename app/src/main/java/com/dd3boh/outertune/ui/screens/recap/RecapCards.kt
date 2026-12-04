@@ -33,7 +33,7 @@ import androidx.core.content.FileProvider
 import androidx.core.graphics.createBitmap
 import androidx.core.graphics.withRotation
 import androidx.core.graphics.withTranslation
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.recap.RecapPlaylist
 import com.dd3boh.outertune.recap.RecapShown
 import com.dd3boh.outertune.utils.shareSheet
@@ -165,7 +165,7 @@ object RecapCards {
     /** The mark and [line] after it, with [year] in lemon wherever the words put it. */
     private fun heading(context: Context, canvas: Canvas, template: String, year: String) {
         val icon = 78f
-        canvas.drawCircle(PAD + icon / 2, PAD + icon / 2, icon / 2, Paint(Paint.ANTI_ALIAS_FLAG).apply { color = RecapRed.int() })
+        canvas.drawCircle(PAD + icon / 2, PAD + icon / 2, icon / 2, Paint(Paint.ANTI_ALIAS_FLAG).apply { color = RecapPurple.int() })
         ContextCompat.getDrawable(context, R.drawable.launcher_foreground)?.mutate()?.let {
             it.setBounds(PAD.toInt(), PAD.toInt(), (PAD + icon).toInt(), (PAD + icon).toInt())
             it.draw(canvas)
@@ -354,7 +354,7 @@ object RecapCards {
         val mx = cx
         val my = 930f
         canvas.drawCircle(mx, my, icon / 2, Paint(Paint.ANTI_ALIAS_FLAG).apply {
-            color = RecapRed.int()
+            color = RecapPurple.int()
             setShadowLayer(24f, 0f, 14f, RecapInk.Shade.copy(alpha = 0.3f).int())
         })
         ContextCompat.getDrawable(context, R.drawable.launcher_foreground)?.mutate()?.let {

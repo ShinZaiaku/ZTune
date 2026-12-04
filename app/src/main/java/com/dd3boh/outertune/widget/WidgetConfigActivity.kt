@@ -87,7 +87,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.viewinterop.AndroidView
 import androidx.core.view.WindowCompat
 import androidx.lifecycle.lifecycleScope
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.constants.Unreleased
 import com.dd3boh.outertune.ui.utils.Animations
 import kotlinx.coroutines.DelicateCoroutinesApi
@@ -130,7 +130,7 @@ class WidgetConfigActivity : ComponentActivity() {
         }
 
         // Where the preview sits on the real wallpaper the window is a full one, which the system
-        // draws the wallpaper under and the home screen not at all (Theme.InterTune.WidgetConfig.Wallpaper).
+        // draws the wallpaper under and the home screen not at all (Theme.ZTune.WidgetConfig.Wallpaper).
         // A build whose theme is still the dialog keeps the patch of colour: through a see-through
         // dialog, the home screen's own widgets and icons show behind the preview.
         val onWallpaper = Unreleased.WIDGET_ON_WALLPAPER && !themeFloats()

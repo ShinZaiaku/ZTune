@@ -9,7 +9,7 @@ import android.widget.Toast
 import androidx.lifecycle.viewModelScope
 import androidx.lifecycle.ViewModel
 import com.dd3boh.outertune.MainActivity
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.db.DatabaseFiles
 import com.dd3boh.outertune.db.InternalDatabase
 import com.dd3boh.outertune.db.MusicDatabase

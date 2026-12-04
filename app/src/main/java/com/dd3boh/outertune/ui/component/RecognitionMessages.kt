@@ -38,7 +38,7 @@ import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.repeatOnLifecycle
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.recognition.MicrophoneSettings
 import com.dd3boh.outertune.recognition.ShazamBackoff
 import kotlin.random.Random

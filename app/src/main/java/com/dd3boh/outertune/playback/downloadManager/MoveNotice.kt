@@ -11,7 +11,7 @@ import android.os.SystemClock
 import android.util.Log
 import androidx.core.app.NotificationCompat
 import androidx.core.app.NotificationManagerCompat
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.playback.DownloadsShortcut
 import com.dd3boh.outertune.playback.ExoDownloadService
 

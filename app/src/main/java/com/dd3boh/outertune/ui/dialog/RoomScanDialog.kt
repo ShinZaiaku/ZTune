@@ -54,7 +54,7 @@ import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
 import androidx.core.content.ContextCompat
 import androidx.lifecycle.compose.LocalLifecycleOwner
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.together.RoomCode
 import com.dd3boh.outertune.together.RoomScan
 import java.util.concurrent.Executors

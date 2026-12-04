@@ -69,8 +69,8 @@ object DeviceCard {
     }
 
     val PALETTES: List<Palette> = listOf(
-        // Coral: the app's own red, with apricot, straw, sage and cornflower
-        Palette(rgb(0xF5EDE6), rgbs(0xED5564, 0xF4A582, 0xF2D07E, 0x7FB3A0, 0x6C8EBF), rgb(0x1F2433), rgbs(0x1F2433, 0xFFFBF7), dark = false),
+        // Plum: the app's own purple, with apricot, straw, sage and cornflower
+        Palette(rgb(0xF5EDE6), rgbs(0x4B2E83, 0xF4A582, 0xF2D07E, 0x7FB3A0, 0x6C8EBF), rgb(0x1F2433), rgbs(0x1F2433, 0xFFFBF7), dark = false),
         // Harbour: sea blue, sea glass, sun, terracotta, lavender
         Palette(rgb(0xE9EFF1), rgbs(0x4F8FB0, 0x93CFC9, 0xF2C35B, 0xE6896B, 0x8E8CC2), rgb(0x16222B), rgbs(0x16222B, 0xFBFDFD), dark = false),
         // Orchard: leaf, pale green, light yellow, ochre, green teal

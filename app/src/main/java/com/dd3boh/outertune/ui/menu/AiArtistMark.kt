@@ -12,7 +12,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.Person
 import androidx.compose.material.icons.rounded.SmartToy
 import androidx.datastore.preferences.core.edit
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.constants.AiMarkedArtistsKey
 import com.dd3boh.outertune.constants.AiNotArtistsKey
 import com.dd3boh.outertune.constants.Unreleased

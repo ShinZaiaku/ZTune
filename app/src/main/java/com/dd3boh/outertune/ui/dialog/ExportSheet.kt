@@ -51,7 +51,7 @@ import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import com.dd3boh.outertune.LocalDownloadUtil
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.constants.DownloadBitrate
 import com.dd3boh.outertune.constants.DownloadBitrateKey
 import com.dd3boh.outertune.constants.DownloadFormat

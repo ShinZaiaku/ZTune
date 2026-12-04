@@ -10,7 +10,7 @@ import android.app.NotificationManager
 import android.content.Context
 import android.os.Build
 import android.util.Log
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.recap.RecapAlert
 import com.dd3boh.outertune.playback.ExoDownloadService
 import com.dd3boh.outertune.playback.MusicService

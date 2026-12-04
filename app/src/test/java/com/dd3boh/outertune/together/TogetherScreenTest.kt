@@ -6,6 +6,8 @@
 
 package com.dd3boh.outertune.together
 
+import dev.ztune.app.R
+
 import androidx.compose.ui.text.AnnotatedString
 import com.dd3boh.outertune.ui.dialog.CodeDashes
 import com.dd3boh.outertune.ui.dialog.codeTyped

@@ -46,7 +46,7 @@ import androidx.compose.ui.unit.dp
 import com.dd3boh.outertune.LocalDownloadUtil
 import com.dd3boh.outertune.LocalNetworkConnected
 import com.dd3boh.outertune.LocalPlayerConnection
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.constants.InnerTubeCookieKey
 import com.dd3boh.outertune.utils.WhyStopped
 import com.dd3boh.outertune.utils.WhyStopped.Cause

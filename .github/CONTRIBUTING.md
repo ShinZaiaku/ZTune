@@ -3,8 +3,8 @@
 Building needs JDK 21. From a clone with its submodules (taglib, innertubex, and ffMetadataEx for the full flavour) to an app:
 
 ```bash
-git clone --recurse-submodules https://github.com/ItzSkyeYT/InterTune.git
-cd InterTune
+git clone --recurse-submodules https://github.com/ShinZaiaku/ZTune.git
+cd ZTune
 ./gradlew assembleCoreDebug
 ```
 
@@ -27,15 +27,15 @@ The app runs on Android 7.0 and newer.
 
 | Build type | Installs as | For |
 |---|---|---|
-| `debug` | `dev.skye.intertune.debug` | Everyday work, with the features that are still in progress switched on |
-| `preview` | `dev.skye.intertune.preview` | The same, installed beside a debug build, to try something on a fresh profile |
-| `release` | `dev.skye.intertune` | Releases: shrunk, and signed only where the signing key is |
+| `debug` | `dev.ztune.app.debug` | Everyday work, with the features that are still in progress switched on |
+| `preview` | `dev.ztune.app.preview` | The same, installed beside a debug build, to try something on a fresh profile |
+| `release` | `dev.ztune.app` | Releases: shrunk, and signed only where the signing key is |
 
 Debug and preview builds install next to the released app, so they never touch the library in it.
 
 <br/><br/>
 
-# Contributing to InterTune
+# Contributing to ZTune
 
 These guidelines are inherited from OuterTune and still describe how this fork works. Where an
 example below links to an OuterTune commit or pull request, it is upstream's, kept because it
@@ -43,9 +43,9 @@ illustrates the convention rather than because it happened here.
 
 ## Reporting issues
 
-Found something broken? Open an [issue](https://github.com/ItzSkyeYT/InterTune/issues/new/choose) with the bug form, or post in #bug-reports on the [Discord server](https://discord.gg/68jmqhMjXk). In the app, Settings > About > Report a problem shows the last thing that went wrong. It can send it to us with no account, open the bug form with it on GitHub, or share it as a file to post on Discord.
+Found something broken? Open an [issue](https://github.com/ShinZaiaku/ZTune/issues/new/choose) with the bug form, or post in #bug-reports on the [Discord server](https://discord.gg/68jmqhMjXk). In the app, Settings > About > Report a problem shows the last thing that went wrong. It can send it to us with no account, open the bug form with it on GitHub, or share it as a file to post on Discord.
 
-Everyone who reports issues is thanked in the [README](https://github.com/ItzSkyeYT/InterTune#people). Thank you!
+Everyone who reports issues is thanked in the [README](https://github.com/ShinZaiaku/ZTune#people). Thank you!
 
 ## Translations
 
@@ -54,8 +54,8 @@ We use Weblate. Thank you for the libre tier.
 There are two string files, and both are translated on
 [our Weblate page](https://hosted.weblate.org/projects/intertune/).
 
-- `strings-ot.xml` is InterTune's own, and by far the larger of the two. On Weblate it is called Strings.
-- `strings.xml` comes from OuterTune. On Weblate it is called Core strings. InterTune merges nothing from upstream any more, so what is translated on OuterTune's own Weblate page doesn't reach it.
+- `strings-ot.xml` is ZTune's own, and by far the larger of the two. On Weblate it is called Strings.
+- `strings.xml` comes from OuterTune. On Weblate it is called Core strings. ZTune merges nothing from upstream any more, so what is translated on OuterTune's own Weblate page doesn't reach it.
 
 ### Important
 
@@ -69,7 +69,7 @@ There are two string files, and both are translated on
 
 To make everyone's life easier, there are a set of guidelines that are to be followed when submitting pull requests.
 
-- Keep InterTune's name, icon, app ID, version and services, and don't add an APK: the [fork rules](../docs/FORKS.md) aren't for pull requests.
+- Keep ZTune's name, icon, app ID, version and services, and don't add an APK: the [fork rules](../docs/FORKS.md) aren't for pull requests.
 - One pull request for one feature/issue, please refrain from tackling many features/issues in one pull request
 - Write a descriptive title and a meaningful description
 - Upload images/video for any UI changes

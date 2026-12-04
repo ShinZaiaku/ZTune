@@ -111,7 +111,7 @@ import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import coil3.compose.AsyncImage
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.recap.RecapNote
 import com.dd3boh.outertune.recap.RecapReader
 import com.dd3boh.outertune.recap.RecapShown
@@ -128,7 +128,7 @@ import kotlinx.coroutines.withContext
 import java.time.LocalDate
 
 /** Behind the Recap while it loads: the start screen's own red paper. */
-internal val RecapNight = RecapInk.Red
+internal val RecapNight = RecapInk.Purple
 
 /**
  * The year as a story, full screen, in the calm shapes look (experiments/features/recap/v5-shapes-calm):

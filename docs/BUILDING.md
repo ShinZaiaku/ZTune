@@ -1,12 +1,12 @@
-# Building InterTune
+# Building ZTune
 
 Upstream `v0.10.1` does not build from a clean checkout today. Two of the blockers are already
 fixed as commits here: a dead JitPack pin on NewPipeExtractor, and a licence check that rejected
 GPL-3.0-or-later. The rest is toolchain you install yourself, listed below.
 
 ```bash
-git clone --recurse-submodules https://github.com/ItzSkyeYT/InterTune.git
-cd InterTune
+git clone --recurse-submodules https://github.com/ShinZaiaku/ZTune.git
+cd ZTune
 ./gradlew assembleCoreDebug
 ```
 
@@ -49,10 +49,9 @@ keyPassword=...
 
 Without that file the release build still assembles, unsigned: sign the APK before you install it.
 
-InterTune installs alongside OuterTune because its applicationId is `dev.skye.intertune`, not
-upstream's `com.dd3boh.outertune`. Its releases are signed with a different key as well, which is
-why a build you sign yourself cannot update an InterTune release installed from GitHub, and vice
-versa.
+ZTune installs alongside OuterTune because its applicationId is `dev.ztune.app`, not upstream's
+`com.dd3boh.outertune`. Its release key is also separate from InterTune's, so a ZTune build cannot
+update an InterTune or OuterTune installation, and vice versa.
 
 ## Notes
 

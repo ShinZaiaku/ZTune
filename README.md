@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ItzSkyeYT/InterTune/visionos-fix/assets/intertune.svg" width="140" height="140" alt="InterTune">
+<img src="assets/ztune.svg" width="140" height="140" alt="ZTune">
 
 # ZTune
 
@@ -11,40 +11,37 @@
 
 ### YouTube Music and your own music, in one Android app
 
-[![release](https://img.shields.io/github/v/release/ItzSkyeYT/InterTune?label=release&color=ed5564&labelColor=1b1f24)](https://github.com/ItzSkyeYT/InterTune/releases/latest)
-[![downloads](https://img.shields.io/github/downloads/ItzSkyeYT/InterTune/total?color=ed5564&labelColor=1b1f24)](https://github.com/ItzSkyeYT/InterTune/releases)
+[![release](https://img.shields.io/github/v/release/ShinZaiaku/ZTune?label=release&color=4B2E83&labelColor=1b1f24)](https://github.com/ShinZaiaku/ZTune/releases/latest)
+[![downloads](https://img.shields.io/github/downloads/ShinZaiaku/ZTune/total?color=4B2E83&labelColor=1b1f24)](https://github.com/ShinZaiaku/ZTune/releases)
 [![discord](https://img.shields.io/badge/discord-join-5865f2?logo=discord&logoColor=white&labelColor=1b1f24)](https://discord.gg/68jmqhMjXk)
-[![donors](https://img.shields.io/badge/donors-thank%20you-ed5564?labelColor=1b1f24)](#donors)
+[![donors](https://img.shields.io/badge/donors-thank%20you-4B2E83?labelColor=1b1f24)](#donors)
 [![translated](https://hosted.weblate.org/widget/intertune/strings/svg-badge.svg)](https://hosted.weblate.org/engage/intertune/)
-[![licence](https://img.shields.io/badge/licence-GPL--3.0-ed5564?labelColor=1b1f24)](https://github.com/ItzSkyeYT/InterTune/tree/visionos-fix/LICENSE)
+[![licence](https://img.shields.io/badge/licence-GPL--3.0-4B2E83?labelColor=1b1f24)](LICENSE)
 [![keep android open](https://img.shields.io/badge/keep%20android-open-c62828?labelColor=1b1f24)](https://keepandroidopen.org/)
 
-[Website](https://intertune.app) · [Download](#download) · [Features](#features) · [Good to know](#good-to-know) · [Roadmap](#roadmap) · [Wiki](https://github.com/ItzSkyeYT/InterTune/wiki) · [Discord](https://discord.gg/68jmqhMjXk) · [Contributors](#contributors) · [Donors](#donors)
+[Upstream website](https://intertune.app) · [Download](#download) · [Features](#features) · [Good to know](#good-to-know) · [Roadmap](#roadmap) · [Wiki](https://github.com/ShinZaiaku/ZTune/wiki) · [Issues](https://github.com/ShinZaiaku/ZTune/issues) · [Contributors](#contributors) · [Donors](#donors)
 
 </div>
 
-InterTune is a free, open-source YouTube Music client for Android, forked from [OuterTune](https://github.com/OuterTune/OuterTune) (which came from [InnerTune](https://github.com/z-huang/InnerTune)). It plays YouTube Music and the music on your phone in one queue, works out recommendations on the phone from what you skip and like, casts to Chromecast, FCast, DLNA and AirPlay, lets friends listen together, shows synced lyrics, recognises songs and works in Android Auto. No ads, no tracking, no account needed.
+ZTune is a free, open-source YouTube Music client for Android, based on [InterTune](https://github.com/ItzSkyeYT/InterTune), which is built on [OuterTune](https://github.com/OuterTune/OuterTune) and [InnerTune](https://github.com/z-huang/InnerTune). It plays YouTube Music and the music on your phone in one queue, works out recommendations on the phone from what you skip and like, casts to Chromecast, FCast, DLNA and AirPlay, lets friends listen together, shows synced lyrics, recognises songs and works in Android Auto. No ads, no tracking, no account needed.
 
-> **Warning:** the "InterTune" apps on Google Play and on other APK sites are not this one: they are other companies' apps, with ads. Get InterTune only from this page, Obtainium, F-Droid, Orion Store or OpenAPK.
+> **Warning:** ZTune is an independent fork and is not affiliated with apps named ZTune on Google Play or other APK sites. Only install ZTune builds published from this repository.
 
 ## Download
 
 <div align="center">
 
-[<img src="https://raw.githubusercontent.com/ItzSkyeYT/InterTune/visionos-fix/assets/badge_github.png" alt="Get it on GitHub" height="60">](https://github.com/ItzSkyeYT/InterTune/releases/latest)
-[<img src="https://raw.githubusercontent.com/ItzSkyeYT/InterTune/visionos-fix/assets/badge_obtainium.png" alt="Get it on Obtainium" height="60">](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22dev.skye.intertune%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FItzSkyeYT%2FInterTune%22%2C%22author%22%3A%22ItzSkyeYT%22%2C%22name%22%3A%22InterTune%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%20%5C%22core-release%5C%22%7D%22%7D)<br>
-[<img src="https://raw.githubusercontent.com/ItzSkyeYT/InterTune/visionos-fix/assets/badge_fdroid.svg" alt="Get it on F-Droid" height="60">](https://f-droid.org/packages/dev.skye.intertune/)
-[<img src="https://raw.githubusercontent.com/RookieEnough/Orion-Store/refs/heads/main/assets/orion-badge.png" alt="Get it on Orion Store" height="60">](https://rookieenough.github.io/Orion-Data/redirect.html?id=intertune)
-[<img src="https://raw.githubusercontent.com/ItzSkyeYT/InterTune/visionos-fix/assets/badge_openapk.png" alt="Get it on OpenAPK" height="60">](https://www.openapk.net/intertune/dev.skye.intertune/)
+[<img src="assets/badge_github.png" alt="Get ZTune on GitHub" height="60">](https://github.com/ShinZaiaku/ZTune/releases/latest)
+[<img src="assets/badge_obtainium.png" alt="Get ZTune on Obtainium" height="60">](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22dev.ztune.app%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FShinZaiaku%2FZTune%22%2C%22author%22%3A%22ShinZaiaku%22%2C%22name%22%3A%22ZTune%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%20%5C%22core-release%5C%22%7D%22%7D)
 
-Android 7.0 or later. Once installed, InterTune can look for new versions and install them all by itself.
+Android 7.0 or later. ZTune builds and future releases are published from this repository.
 
 </div>
 
 <details>
 <summary><b>Android won't install it?</b></summary>
 
-Google wants every Android app to come from a developer who sent them their ID. I won't do that, so your phone will block InterTune until you tell it not to. That's already happening in Brazil, Indonesia, Singapore and Thailand, and everywhere else from 2027. It doesn't matter where the APK comes from: GitHub, Obtainium and F-Droid all get blocked the same way.
+Google wants every Android app to come from a developer who sent them their ID. I won't do that, so your phone will block ZTune until you tell it not to. That's already happening in Brazil, Indonesia, Singapore and Thailand, and everywhere else from 2027. It doesn't matter where the APK comes from: GitHub, Obtainium and F-Droid all get blocked the same way.
 
 Pick whatever fits you:
 
@@ -56,7 +53,7 @@ Pick whatever fits you:
 | Rooted | Any root installer, or Shizuku started with root |
 | You have a computer | `adb install` the APK, same as always |
 | On a ROM without Google's apps (LineageOS, GrapheneOS...) | Nothing, this doesn't touch you |
-| InterTune is already installed | It keeps working, only updates get stopped. Sort out one of the above before the next one |
+| ZTune is already installed | It keeps working, only updates get stopped. Sort out one of the above before the next one |
 
 Google's switch:
 
@@ -65,7 +62,7 @@ Google's switch:
 3. Wait 24 hours (Google's choice, not mine)
 4. Go back to that same setting and finish. Pick "indefinitely", the 7 day one runs out after a week
 
-You can switch Developer options back off after that and InterTune still updates.
+You can switch Developer options back off after that and ZTune still updates.
 
 On a Samsung, Auto Blocker stops installs as well. Turn it off for the install and back on after if you want.
 
@@ -153,7 +150,7 @@ On a Samsung, Auto Blocker stops installs as well. Turn it off for the install a
 - Your playlists, albums and artists in your own order
 - Sync that never loses songs, and scrobbling to Last.fm, ListenBrainz or both
 - Automatic backups, a history of every play, and stats that stay on your phone
-- InterTune Recap, from 2 December: your year in music, worked out on your phone
+- ZTune Recap, from 2 December: your year in music, worked out on your phone
 
 </td>
 <td width="50%" valign="top">
@@ -197,23 +194,23 @@ On a Samsung, Auto Blocker stops installs as well. Turn it off for the install a
 </tr>
 </table>
 
-Every change in detail, and why this fork exists: [docs/FEATURES.md](https://github.com/ItzSkyeYT/InterTune/blob/visionos-fix/docs/FEATURES.md)
+Every change in detail, and why this fork exists: [docs/FEATURES.md](docs/FEATURES.md)
 
 ## Good to know
 
-- **Coming from OuterTune?** InterTune installs beside it, as `dev.skye.intertune`. Back up in OuterTune (Settings > Backup and restore) and restore the file here.
-- **Signing in is optional.** There is a small chance that YouTube restricts or closes an account used with InterTune. Everything works without one.
-- **Listen together** needs Android 8 or newer, and InterTune 0.13 on every phone in the room.
-- **Songs on your phone** need Android's Music and audio permission (Files and media, or Storage, before Android 13). If they don't show up or don't play, allow it for InterTune in Android's settings, choose your music folders in Settings > Local media > Configure scan locations, and tap Scan.
-- **On Android 13 and newer**, InterTune asks once to show notifications, the first time you start a sleep timer, a download or a room. Without them you don't see the timer's countdown or a download's progress. You can allow them any time in Android's settings.
+- **Coming from OuterTune?** ZTune installs beside it, as `dev.ztune.app`. Back up in OuterTune (Settings > Backup and restore) and restore the file here.
+- **Signing in is optional.** There is a small chance that YouTube restricts or closes an account used with ZTune. Everything works without one.
+- **Listen together** needs Android 8 or newer, and ZTune 0.13 on every phone in the room.
+- **Songs on your phone** need Android's Music and audio permission (Files and media, or Storage, before Android 13). If they don't show up or don't play, allow it for ZTune in Android's settings, choose your music folders in Settings > Local media > Configure scan locations, and tap Scan.
+- **On Android 13 and newer**, ZTune asks once to show notifications, the first time you start a sleep timer, a download or a room. Without them you don't see the timer's countdown or a download's progress. You can allow them any time in Android's settings.
 - **Last.fm scrobbling stays free** after 1 December 2026. Only Last.fm's similar songs need a paid plan from that day, so similar songs come from YouTube alone.
-- **Why playback breaks in other apps**, and what InterTune does about it: [docs/403.md](https://github.com/ItzSkyeYT/InterTune/blob/visionos-fix/docs/403.md)
-- **InterTune stands with [Keep Android Open](https://keepandroidopen.org/).** It will not join Google's developer registration, which would tie every Android app to an ID handed to Google.
-- If InterTune is useful to you, a star on this page helps other people find the real one.
+- **Why playback breaks in other apps**, and what ZTune does about it: [docs/403.md](https://github.com/ItzSkyeYT/InterTune/blob/visionos-fix/docs/403.md)
+- **ZTune stands with [Keep Android Open](https://keepandroidopen.org/).** It will not join Google's developer registration, which would tie every Android app to an ID handed to Google.
+- If ZTune is useful to you, a star on this page helps other people find the real one.
 
 ## Roadmap
 
-What's being worked on, roughly in order. `[x]` is done, `[~]` is built and being tested, `[ ]` is still to do. Nothing here has a date, and plans can change. Ideas are welcome in #feature-requests on [Discord](https://discord.gg/68jmqhMjXk) or as a [GitHub issue](https://github.com/ItzSkyeYT/InterTune/issues/new/choose).
+What's being worked on, roughly in order. `[x]` is done, `[~]` is built and being tested, `[ ]` is still to do. Nothing here has a date, and plans can change. Ideas are welcome in #feature-requests on [Discord](https://discord.gg/68jmqhMjXk) or as a [GitHub issue](https://github.com/ShinZaiaku/ZTune/issues/new/choose).
 
 What 0.13 brought is in [its release notes](https://github.com/ItzSkyeYT/InterTune/releases/tag/v0.13).
 
@@ -251,7 +248,7 @@ What 0.13 brought is in [its release notes](https://github.com/ItzSkyeYT/InterTu
 `[x]` Speed dial on Home, or Keep listening as before: your pick in Look and feel\
 `[x]` Lyrics in big lines, each singer on their own side, with a menu to fix them or pick where they come from\
 `[ ]` The queue: radio choices as chips, and a lock\
-`[ ]` Roomier settings, and one page for the services InterTune connects to\
+`[ ]` Roomier settings, and one page for the services ZTune connects to\
 `[x]` Playlist folders\
 `[x]` Living blur in your own colours for a song, one to five, picked from its cover\
 `[ ]` Music videos ([#96](https://github.com/ItzSkyeYT/InterTune/issues/96))\
@@ -263,7 +260,7 @@ What 0.13 brought is in [its release notes](https://github.com/ItzSkyeYT/InterTu
 `[ ]` Lyrics translated by AI with your own key, if you turn it on ([#177](https://github.com/ItzSkyeYT/InterTune/issues/177))\
 `[ ]` A page with every poll, to see or change what you answered\
 `[ ]` Music to a speaker of your choice while a call stays on the phone ([#117](https://github.com/ItzSkyeYT/InterTune/issues/117))\
-`[~]` InterTune's own screen on Chromecasts, with Google Home's Next button working\
+`[~]` ZTune's own screen on Chromecasts, with Google Home's Next button working\
 `[~]` Spatial audio for surround recordings, and Strength, Room and Ambience controls\
 `[~]` Similar artists in the Favourite artists mix\
 `[ ]` Tablets: settings in two panes, and the player as a side pane that can show lyrics *(in progress)* ([#140](https://github.com/ItzSkyeYT/InterTune/issues/140))\
@@ -278,7 +275,7 @@ What 0.13 brought is in [its release notes](https://github.com/ItzSkyeYT/InterTu
 
 `[ ]` Mix: songs in a playlist blend into each other like a DJ set, with an editor to shape each change *(in progress)*\
 `[~]` A filter for AI-made songs (the poll in #general said yes)\
-`[ ]` Share a playlist you made with a link that opens it in InterTune\
+`[ ]` Share a playlist you made with a link that opens it in ZTune\
 `[ ]` Your library in sync with YouTube Music both ways, changes made offline sent when you're back\
 `[ ]` Copy your library to another YouTube account\
 `[ ]` AirPlay 2 speakers\
@@ -291,17 +288,17 @@ What 0.13 brought is in [its release notes](https://github.com/ItzSkyeYT/InterTu
 
 ## Translations
 
-InterTune is translated on [Weblate](https://hosted.weblate.org/engage/intertune/). The chart below shows how far each language is, and every one of them can use a hand.
+ZTune is translated on [Weblate](https://hosted.weblate.org/engage/intertune/). The chart below shows how far each language is, and every one of them can use a hand.
 
 <a href="https://hosted.weblate.org/engage/intertune/"><img src="https://hosted.weblate.org/widget/intertune/strings/horizontal-auto.svg" alt="Translation status"></a>
 
-Spotted a wrong translation? Fix it on Weblate, or [say so here](https://github.com/ItzSkyeYT/InterTune/issues/new?template=translation_report.yml).
+Spotted a wrong translation? Fix it on Weblate, or [say so here](https://github.com/ShinZaiaku/ZTune/issues/new?template=translation_report.yml).
 
 ## Building
 
 ```bash
-git clone --recurse-submodules https://github.com/ItzSkyeYT/InterTune.git
-cd InterTune
+git clone --recurse-submodules https://github.com/ShinZaiaku/ZTune.git
+cd ZTune
 ./gradlew assembleCoreDebug
 ```
 
@@ -321,11 +318,11 @@ Thank you so much, everyone, for your support in this growing project!
 
 ## Contributors
 
-<p align="center">People whose code is in InterTune. Thank you for building it with me!</p>
+<p align="center">People whose code is in ZTune. Thank you for building it with me!</p>
 
 <p align="center"><a href="https://github.com/3SSF"><img src="https://github.com/3SSF.png?size=128" width="64" height="64" alt="3SSF"></a><br><b><a href="https://github.com/3SSF">3SSF</a></b><br><sub>The first code from outside: a music note on local songs with no cover (<a href="https://github.com/ItzSkyeYT/InterTune/pull/161">#161</a>) · November 2026</sub></p>
 
-<p align="center"><b>Translators</b><br>InterTune speaks your language thanks to everyone translating it on <a href="https://hosted.weblate.org/engage/intertune/">Weblate</a>, and especially <b>Mickaël Binos</b> (French) and <b>Jacek Krewniak</b> (Polish). Thank you!</p>
+<p align="center"><b>Translators</b><br>ZTune speaks your language thanks to everyone translating it on <a href="https://hosted.weblate.org/engage/intertune/">Weblate</a>, and especially <b>Mickaël Binos</b> (French) and <b>Jacek Krewniak</b> (Polish). Thank you!</p>
 
 <p align="center"><b>Want to help?</b> <a href=".github/CONTRIBUTING.md">CONTRIBUTING.md</a> says how to build it, and the <a href="https://discord.gg/68jmqhMjXk">Discord server</a> is the place to ask for a first task.</p>
 
@@ -358,14 +355,14 @@ Thank you so much, everyone, for your support in this growing project!
 
 ## Special thanks
 
-InterTune stands on a lot of other people's work.
+ZTune stands on a lot of other people's work.
 
 #### Where it comes from
 
 | Project | By | For |
 |---|---|---|
 | [InnerTune](https://github.com/z-huang/InnerTune) | [Zion Huang](https://github.com/z-huang) | The app it all started from |
-| [OuterTune](https://github.com/OuterTune/OuterTune) | [Michael Zh](https://github.com/mikooomich) · [Davide Garberi](https://github.com/DD3Boh) | The fork InterTune is built on, where the most work is from |
+| [OuterTune](https://github.com/OuterTune/OuterTune) | [Michael Zh](https://github.com/mikooomich) · [Davide Garberi](https://github.com/DD3Boh) | The fork ZTune is built on, where the most work is from |
 | [AsterTune](https://github.com/yuuichi-s/AsterTune) | [yuuichi-s](https://github.com/yuuichi-s) | The same `VISIONOS` fix, found on their own; how a signed-in play reaches the right channel's YouTube history follows its request (6ea96c90), and the po token page works the way its does |
 | [Metrolist](https://github.com/MetrolistGroup/Metrolist) | [MetrolistGroup](https://github.com/MetrolistGroup) | A lot of inspiration, this README included |
 | [Essentials](https://github.com/sameerasw/essentials) · [sameerasw.com](https://sameerasw.com) | [Sameera Wijerathna](https://github.com/sameerasw) | The design language the app and its site learn from |
@@ -385,13 +382,13 @@ InterTune stands on a lot of other people's work.
 |---|---|
 | [rii2609](https://github.com/rii2609) | The idea for Liquid glass |
 | Everyone who [reports issues](https://github.com/ItzSkyeYT/InterTune/issues) | Finding what needs fixing, as well as great ideas |
-| Everyone translating on [Weblate](https://hosted.weblate.org/engage/intertune/) | InterTune in your language |
+| Everyone translating on [Weblate](https://hosted.weblate.org/engage/intertune/) | ZTune in your language |
 
 ## Licence
 
 GPL-3.0-only. See [LICENSE](https://github.com/ItzSkyeYT/InterTune/tree/visionos-fix/LICENSE).
 
-Sharing your own version of InterTune? Read the [fork rules](docs/FORKS.md) first: they apply before you share a single build. They don't apply to pull requests.
+Sharing your own version of ZTune? Read the [fork rules](docs/FORKS.md) first: they apply before you share a single build. They don't apply to pull requests.
 
 <details>
 <summary>Why "only"</summary>

@@ -6,6 +6,8 @@
 
 package com.dd3boh.outertune.ui.menu
 
+import dev.ztune.app.R
+
 import com.dd3boh.outertune.ui.menu.OpenFileLocation.Ask
 import com.dd3boh.outertune.ui.menu.OpenFileLocation.Finding
 import com.dd3boh.outertune.ui.menu.OpenFileLocation.Plan
@@ -90,7 +92,7 @@ class OpenFileLocationTest {
 
     @Test
     fun `nothing found is tried as before, and the apps the document finds are left to the system`() {
-        val own = "dev.skye.intertune"
+        val own = "dev.ztune.app"
         assertEquals(Plan.None, OpenFileLocation.plan(emptyList(), emptyList(), own))
         assertEquals(Plan.Document, OpenFileLocation.plan(listOf("files"), emptyList(), own))
         // Two apps answer the document and nobody else does: the system's own list, with its Always, as before.
@@ -102,12 +104,12 @@ class OpenFileLocationTest {
     @Test
     fun `one app that wants its own way is asked directly`() {
         val zip = finding("zarchiver", OpenFileLocation.resourceFolderAsk)
-        assertEquals(Plan.Single(zip), OpenFileLocation.plan(emptyList(), listOf(zip), "dev.skye.intertune"))
+        assertEquals(Plan.Single(zip), OpenFileLocation.plan(emptyList(), listOf(zip), "dev.ztune.app"))
     }
 
     @Test
     fun `two or more apps are one picker, the document as its intent and the other ways given to it`() {
-        val own = "dev.skye.intertune"
+        val own = "dev.ztune.app"
         val myFiles = finding("com.sec.android.app.myfiles", OpenFileLocation.samsungAsk)
         val zip = finding("zarchiver", OpenFileLocation.resourceFolderAsk)
         // A phone where Files and the XAPK installer answer the document, and ZArchiver and My Files do not.
@@ -131,7 +133,7 @@ class OpenFileLocationTest {
 
     @Test
     fun `an app that answers several ways is one entry, by the first way`() {
-        val own = "dev.skye.intertune"
+        val own = "dev.ztune.app"
         val first = finding("zarchiver", OpenFileLocation.samsungAsk)
         val again = finding("zarchiver", OpenFileLocation.resourceFolderAsk)
         val third = finding("zarchiver", OpenFileLocation.inodeDirectoryAsk)
@@ -145,7 +147,7 @@ class OpenFileLocationTest {
 
     @Test
     fun `an app the document already finds is not added a second time`() {
-        val own = "dev.skye.intertune"
+        val own = "dev.ztune.app"
         // The XAPK installer answers all three ways, and is in the document's list: it stays there only.
         val xapkByFolder = finding("xapk", OpenFileLocation.resourceFolderAsk)
         val xapkByInode = finding("xapk", OpenFileLocation.inodeDirectoryAsk)
@@ -159,7 +161,7 @@ class OpenFileLocationTest {
 
     @Test
     fun `any number of apps is offered, all as alternate intents, and the first two also named as initial ones`() {
-        val own = "dev.skye.intertune"
+        val own = "dev.ztune.app"
         val many = listOf(
             finding("com.sec.android.app.myfiles", OpenFileLocation.samsungAsk),
             finding("zarchiver", OpenFileLocation.resourceFolderAsk),
@@ -181,7 +183,7 @@ class OpenFileLocationTest {
 
     @Test
     fun `InterTune itself is never offered`() {
-        val own = "dev.skye.intertune"
+        val own = "dev.ztune.app"
         val me = finding(own, OpenFileLocation.resourceFolderAsk)
         assertEquals(Plan.None, OpenFileLocation.plan(listOf(own), listOf(me), own))
         assertEquals(Plan.Document, OpenFileLocation.plan(listOf("files", own), listOf(me), own))

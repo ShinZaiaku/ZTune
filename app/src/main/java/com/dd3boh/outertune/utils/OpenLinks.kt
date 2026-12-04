@@ -18,7 +18,7 @@ import android.util.Log
 import androidx.core.net.toUri
 
 /**
- * "Open links in InterTune" (Settings > Library and content): whether this install takes the
+ * "Open links in ZTune" (Settings > Library and content): whether this install takes the
  * links the manifest gives to the activity [COMPONENT]: the share page's, YouTube's and YouTube Music's.
  *
  * An app cannot flip Android's own "Open supported links", but it can enable and disable its own

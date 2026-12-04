@@ -47,7 +47,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.DialogProperties
 import androidx.media3.common.Player
 import com.dd3boh.outertune.LocalPlayerConnection
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.cast.AirPlay
 import com.dd3boh.outertune.cast.CastDevice
 import com.dd3boh.outertune.cast.CastProtocol

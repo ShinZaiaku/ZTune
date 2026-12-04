@@ -23,7 +23,7 @@ import androidx.core.app.NotificationManagerCompat
 import androidx.datastore.preferences.core.edit
 import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.withStarted
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.constants.PhoneAudioExplainedKey
 import com.dd3boh.outertune.utils.dataStore
 import kotlinx.coroutines.flow.first

@@ -14,7 +14,7 @@ import androidx.annotation.StringRes
 import androidx.datastore.preferences.core.edit
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.constants.RecapPlaylistOnYouTubeMusicKey
 import com.dd3boh.outertune.constants.RecapOpenedOnKey
 import com.dd3boh.outertune.constants.RecapWatchedKey

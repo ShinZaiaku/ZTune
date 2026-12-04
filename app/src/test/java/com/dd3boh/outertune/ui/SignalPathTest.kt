@@ -6,7 +6,7 @@
 
 package com.dd3boh.outertune.ui
 
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.cast.CastDevice
 import com.dd3boh.outertune.cast.CastProtocol
 import com.dd3boh.outertune.cast.SentForm

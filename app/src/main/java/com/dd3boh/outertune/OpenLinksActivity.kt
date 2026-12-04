@@ -14,7 +14,7 @@ import android.util.Log
 
 /**
  * Where the links the app opens for others arrive (the manifest's filters for the share page,
- * YouTube and YouTube Music), so that "Open links in InterTune" has a component to turn off. It
+ * YouTube and YouTube Music), so that "Open links in ZTune" has a component to turn off. It
  * shows nothing: it hands the intent, as it came, to MainActivity and finishes, so MainActivity
  * reads the link exactly as one that started it directly (launchLink, newIntentLink).
  *

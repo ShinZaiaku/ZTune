@@ -6,6 +6,8 @@
 
 package com.dd3boh.outertune.ui.screens.walkthrough
 
+import dev.ztune.app.BuildConfig
+
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotNull

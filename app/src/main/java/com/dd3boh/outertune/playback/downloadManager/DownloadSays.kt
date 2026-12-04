@@ -9,7 +9,7 @@ package com.dd3boh.outertune.playback.downloadManager
 import android.content.Context
 import android.util.Log
 import android.widget.Toast
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.constants.DownloadPathKey
 import com.dd3boh.outertune.utils.Toaster
 import com.dd3boh.outertune.utils.dataStore
@@ -23,7 +23,7 @@ import java.util.concurrent.ConcurrentHashMap
 
 /**
  * What the Download action says of where a song goes on the simpler page (DownloadsSimpleLook.C):
- * once the songs are there, "3 songs saved to Music/InterTune", or that they are kept inside the
+ * once the songs are there, "3 songs saved to Music/ZTune", or that they are kept inside the
  * app. Only for downloads asked for by hand, never for the ones a like or a sync starts. Says
  * nothing where the page is today's.
  */

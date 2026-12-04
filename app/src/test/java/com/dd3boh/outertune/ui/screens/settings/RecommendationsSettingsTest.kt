@@ -6,7 +6,7 @@
 
 package com.dd3boh.outertune.ui.screens.settings
 
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.constants.QuickPicksSource
 import com.dd3boh.outertune.engine.ContextChip
 import com.dd3boh.outertune.engine.Lean

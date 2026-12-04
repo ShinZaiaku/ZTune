@@ -19,7 +19,7 @@ import android.graphics.Shader
 import android.util.Log
 import android.util.LruCache
 import androidx.core.content.ContextCompat
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import kotlin.math.ceil
 import kotlin.math.roundToInt
 import kotlin.math.sqrt

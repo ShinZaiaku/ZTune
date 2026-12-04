@@ -6,6 +6,8 @@
 
 package com.dd3boh.outertune.widget
 
+import dev.ztune.app.R
+
 import androidx.media3.common.C
 import com.google.material.color.hct.Hct
 import org.junit.Assert.assertEquals

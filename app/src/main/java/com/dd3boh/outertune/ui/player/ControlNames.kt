@@ -15,7 +15,7 @@ import androidx.compose.ui.semantics.role
 import androidx.compose.ui.semantics.semantics
 import androidx.media3.common.Player.REPEAT_MODE_ALL
 import androidx.media3.common.Player.REPEAT_MODE_ONE
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 
 /**
  * What a screen reader says for the player's own buttons, which are pictures with nothing

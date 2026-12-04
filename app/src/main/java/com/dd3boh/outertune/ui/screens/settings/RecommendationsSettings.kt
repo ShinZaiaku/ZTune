@@ -38,7 +38,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import androidx.navigation.NavController
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.constants.AdventurousnessKey
 import com.dd3boh.outertune.constants.ContextChipKey
 import com.dd3boh.outertune.constants.DefaultAdventurousness

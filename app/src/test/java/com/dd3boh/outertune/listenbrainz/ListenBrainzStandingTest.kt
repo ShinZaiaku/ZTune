@@ -40,7 +40,7 @@ import java.net.UnknownHostException
  */
 class ListenBrainzStandingTest {
 
-    private val app = ListenBrainz.App("InterTune", "0.13.1", "https://github.com/ItzSkyeYT/InterTune")
+    private val app = ListenBrainz.App("ZTune", "0.13.1", "https://github.com/ShinZaiaku/ZTune")
 
     /** Made up, shaped like a real one. */
     private val token = "b5d5a3e2-7f41-4c2e-9a1d-3c6f0e8d4a71"

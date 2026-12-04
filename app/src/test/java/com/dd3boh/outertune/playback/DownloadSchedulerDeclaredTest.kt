@@ -14,7 +14,7 @@ import java.io.File
  * The download service's scheduler needs its job service in the manifest. When downloads have to
  * wait, PlatformScheduler schedules a job on PlatformSchedulerService, and JobScheduler refuses a
  * service the app does not declare: in 0.11.5 to 0.12.1 that crashed ExoDownloadService as it
- * started (issue #43, "No such service ComponentInfo{dev.skye.intertune/R2.a}").
+ * started (issue #43, "No such service ComponentInfo{dev.ztune.app/R2.a}").
  */
 class DownloadSchedulerDeclaredTest {
 

@@ -44,7 +44,7 @@ import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.dp
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.constants.MediaControlButtonsKey
 import com.dd3boh.outertune.playback.MediaControlButton
 import com.dd3boh.outertune.playback.MediaControlButtons

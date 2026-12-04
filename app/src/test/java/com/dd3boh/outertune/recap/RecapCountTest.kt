@@ -32,7 +32,7 @@ class RecapCountTest {
     fun `the count carries the four fields of a banner's first opening, and no id`() {
         val data = RecapCount.data(2026, "0.13")
         assertEquals(listOf("poll", "poll_id", "type", "version"), data.keys.toList())
-        assertEquals("InterTune Recap 2026", data["poll"])
+        assertEquals("ZTune Recap 2026", data["poll"])
         assertEquals("recap-2026", data["poll_id"])
         assertEquals("recap", data["type"])
         assertFalse("id" in data)

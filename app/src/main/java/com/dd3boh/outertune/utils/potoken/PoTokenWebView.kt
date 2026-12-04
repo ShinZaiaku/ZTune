@@ -16,7 +16,7 @@ import androidx.annotation.RequiresApi
 import androidx.collection.ArrayMap
 import androidx.webkit.WebSettingsCompat
 import androidx.webkit.WebViewFeature
-import com.dd3boh.outertune.BuildConfig
+import dev.ztune.app.BuildConfig
 import com.dd3boh.outertune.utils.AppLanguage
 import com.zionhuang.innertube.YouTube
 import kotlinx.coroutines.CoroutineExceptionHandler

@@ -6,7 +6,7 @@
 
 package com.dd3boh.outertune.ui.screens.settings
 
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.ui.screens.walkthrough.Tour
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
@@ -15,9 +15,9 @@ import org.junit.Test
 import java.io.File
 
 /**
- * The row "Open links in InterTune" (OpenLinks) in Settings and in the search of Settings: where
+ * The row "Open links in ZTune" (OpenLinks) in Settings and in the search of Settings: where
  * it sits, that it is found by what people type, that its title carries the name of the build it
- * is in (InterTune, InterTune Preview, InterTune Debug) in the row and in the results alike, and
+ * is in (ZTune, ZTune Preview, ZTune Debug) in the row and in the results alike, and
  * its words in English and in French. SettingsIndexTest holds the row and its entry to each other.
  */
 class OpenLinksSettingsTest {
@@ -54,21 +54,21 @@ class OpenLinksSettingsTest {
     @Test
     fun `search finds it by its name, its kind and what people call it`() {
         val index = SettingsSearchIndex.of(text(english), engine = true)
-        for (query in listOf("open links", "links", "link", "default app", "open by default", "supported links", "youtube music", "preview", "intertune")) {
+        for (query in listOf("open links", "links", "link", "default app", "open by default", "supported links", "youtube music", "preview", "ztune")) {
             assertTrue(query, index.search(query).any { it.entry == entry })
         }
-        assertEquals("Open links in InterTune", index.search("open links").first().title)
+        assertEquals("Open links in ZTune", index.search("open links").first().title)
         assertEquals("Library and content", index.search("open links").first().place.substringBefore(" ›"))
     }
 
     @Test
     fun `its title names the build it is in, in the results as on the row`() {
-        for (name in listOf("InterTune", "InterTune Preview", "InterTune Debug")) {
+        for (name in listOf("ZTune", "ZTune Preview", "ZTune Debug")) {
             val index = SettingsSearchIndex.of(text(english), engine = true, appName = name)
             assertEquals("Open links in $name", titles(index, "open links").first())
         }
-        val french = SettingsSearchIndex.of(text(french), engine = true, appName = "InterTune Preview")
-        assertEquals("Ouvrir les liens dans InterTune Preview", titles(french, "ouvrir les liens").first())
+        val french = SettingsSearchIndex.of(text(french), engine = true, appName = "ZTune Preview")
+        assertEquals("Ouvrir les liens dans ZTune Preview", titles(french, "ouvrir les liens").first())
         for (query in listOf("liens", "liens pris en charge", "application par défaut", "youtube music")) {
             assertTrue(query, french.search(query).any { it.entry == entry })
         }
@@ -78,13 +78,13 @@ class OpenLinksSettingsTest {
     fun `no title of the index is shown with its placeholder`() {
         val placeholder = Regex("""%(\d+\$)?[sdf]""")
         for ((language, texts) in listOf("English" to english, "French" to french)) {
-            val index = SettingsSearchIndex.of(text(texts), engine = true, appName = "InterTune Debug")
+            val index = SettingsSearchIndex.of(text(texts), engine = true, appName = "ZTune Debug")
             // Every entry looked up by its own title: whatever the results then show for it.
             val shown = SETTINGS_INDEX.filter { it.there }.flatMap { entry ->
-                index.search(text(texts)(entry.title).replace(APP_NAME_IN_TITLE, "InterTune Debug")).map { it.title }
+                index.search(text(texts)(entry.title).replace(APP_NAME_IN_TITLE, "ZTune Debug")).map { it.title }
             }.toSet()
             assertTrue("$language: ${shown.filter { placeholder.containsMatchIn(it) }}", shown.none { placeholder.containsMatchIn(it) })
-            assertTrue("$language: the name is put in", "Open links in InterTune Debug" in shown || "Ouvrir les liens dans InterTune Debug" in shown)
+            assertTrue("$language: the name is put in", "Open links in ZTune Debug" in shown || "Ouvrir les liens dans ZTune Debug" in shown)
         }
         // Only a title written for it carries the name: the placeholder is the one the row fills in.
         val named = SETTINGS_INDEX.filter { APP_NAME_IN_TITLE in english.getValue(nameOf.getValue(it.title)) }.map { nameOf.getValue(it.title) }
@@ -146,10 +146,10 @@ class OpenLinksSettingsTest {
     }
 
     @Test
-    fun `each build names itself, so the title reads InterTune, InterTune Preview or InterTune Debug`() {
+    fun `each build names itself, so the title reads ZTune, ZTune Preview or ZTune Debug`() {
         fun name(folder: String) = Regex("""<string name="app_name">([^<]*)</string>""").find(File("src/$folder/res/values/app_name.xml").readText())!!.groupValues[1]
-        assertEquals("InterTune", name("main"))
-        assertEquals("InterTune Preview", name("preview"))
-        assertEquals("InterTune Debug", name("debug"))
+        assertEquals("ZTune", name("main"))
+        assertEquals("ZTune Preview", name("preview"))
+        assertEquals("ZTune Debug", name("debug"))
     }
 }

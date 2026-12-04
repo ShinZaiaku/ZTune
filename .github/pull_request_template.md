@@ -7,7 +7,7 @@ Out of scope: rebases onto newer upstream, and redesigns of the portrait player,
 their places. Glass stays on floating controls: not on song rows, grids, artwork, the lyrics body or
 the tablet nav rail. Translations go through Weblate: https://hosted.weblate.org/engage/intertune/
 
-Keep InterTune's name, icon, app ID, version and services, and don't add an APK: the fork rules
+Keep ZTune's name, icon, app ID, version and services, and don't add an APK: the fork rules
 aren't for pull requests.
 
 Delete any section below that does not apply rather than leaving it empty.
@@ -35,7 +35,7 @@ landscape work were invisible in a still.
 ## Built and tested
 
 <!-- Building it and running it is the one thing genuinely required. Build setup is in the README:
-https://github.com/ItzSkyeYT/InterTune#building -->
+https://github.com/ShinZaiaku/ZTune#building -->
 
 - Device and Android version:
 - Variant built: <!-- coreDebug, coreRelease, fullDebug, ... -->

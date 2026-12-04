@@ -6,6 +6,8 @@
 
 package com.dd3boh.outertune.migration
 
+import dev.ztune.app.R
+
 /**
  * A tool that writes the file an import reads, and where it lives. [host] is the one place its
  * pages may be on: an address here is opened in the browser from a tap, so it is never built

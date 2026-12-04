@@ -52,8 +52,8 @@ import androidx.compose.material.icons.rounded.Translate
 import androidx.compose.material.icons.rounded.Tune
 import androidx.compose.material.icons.rounded.Widgets
 import androidx.compose.ui.graphics.vector.ImageVector
-import com.dd3boh.outertune.BuildConfig
-import com.dd3boh.outertune.R
+import dev.ztune.app.BuildConfig
+import dev.ztune.app.R
 import com.dd3boh.outertune.constants.Unreleased
 import com.dd3boh.outertune.ui.menu.BlockArtistIcon
 import com.dd3boh.outertune.ui.menu.DontPlayIcon

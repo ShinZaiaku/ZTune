@@ -12,7 +12,7 @@ import androidx.activity.ComponentActivity
 import androidx.compose.material3.SnackbarDuration
 import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.SnackbarResult
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.db.MusicDatabase
 import com.dd3boh.outertune.db.entities.SongEntity
 import com.dd3boh.outertune.utils.NotSaved

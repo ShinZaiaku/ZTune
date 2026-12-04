@@ -6,7 +6,7 @@
 
 package com.dd3boh.outertune.ui.component
 
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.utils.UpdateInstaller
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

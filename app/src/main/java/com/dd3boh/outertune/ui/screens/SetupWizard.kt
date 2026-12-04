@@ -125,9 +125,9 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import androidx.navigation.NavController
 import androidx.navigation.navOptions
-import com.dd3boh.outertune.BuildConfig
+import dev.ztune.app.BuildConfig
 import com.dd3boh.outertune.LocalDownloadUtil
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.constants.AutomaticScannerKey
 import com.dd3boh.outertune.constants.DEFAULT_ENABLED_FILTERS
 import com.dd3boh.outertune.constants.DEFAULT_ENABLED_TABS
@@ -1004,7 +1004,7 @@ fun SetupWizard(
                                         IconLabelButton(
                                             text = "GitHub",
                                             icon = Icons.Rounded.Code,
-                                            onClick = { uriHandler.openUri("https://github.com/ItzSkyeYT/InterTune") },
+                                            onClick = { uriHandler.openUri(com.dd3boh.outertune.constants.Links.REPO) },
                                             modifier = Modifier.padding(horizontal = 8.dp)
                                         )
 

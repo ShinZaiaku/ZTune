@@ -4,7 +4,7 @@ import android.content.Context
 import androidx.datastore.core.DataMigration
 import androidx.datastore.preferences.core.MutablePreferences
 import androidx.datastore.preferences.core.Preferences
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 
 /*
 ---------------------------

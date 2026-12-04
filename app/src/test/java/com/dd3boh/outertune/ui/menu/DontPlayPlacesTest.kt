@@ -6,7 +6,7 @@
 
 package com.dd3boh.outertune.ui.menu
 
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.ui.screens.settings.exclusionInForce
 import com.dd3boh.outertune.ui.screens.settings.exclusionReason
 import com.dd3boh.outertune.ui.screens.settings.showsDontPlayNote

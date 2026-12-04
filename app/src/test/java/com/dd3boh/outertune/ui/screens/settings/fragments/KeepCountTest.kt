@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2026 InterTune
+ * Copyright (C) 2026 ZTune
  *
  * SPDX-License-Identifier: GPL-3.0
  */
@@ -25,10 +25,10 @@ import org.junit.Test
  */
 class KeepCountTest {
 
-    private val app = "InterTune"
+    private val app = "ZTune"
 
     /** Fourteen of ours, a second apart, so Keep 5 deletes nine and Keep 3 eleven. */
-    private val folder = (0 until 14).map { "InterTune_25_202609301200%02d.backup".format(it) }
+    private val folder = (0 until 14).map { "ZTune_25_202609301200%02d.backup".format(it) }
 
     private val saved = mutableListOf<Int>()
     private val asked = mutableListOf<Int>()

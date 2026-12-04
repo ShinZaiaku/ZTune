@@ -7,7 +7,7 @@
 package com.dd3boh.outertune.utils
 
 import android.os.Build
-import com.dd3boh.outertune.BuildConfig
+import dev.ztune.app.BuildConfig
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
@@ -235,7 +235,7 @@ object ProblemLog {
         /** The steps before the problem ([ReportTrail.View.text]): this run's only, they are not kept past it. */
         trail: String? = null,
     ): String = buildString {
-        appendLine("InterTune $build")
+        appendLine("ZTune $build")
         appendLine(device)
         appendLine("Installed from: $installedFrom")
         phoneNow?.let { appendLine("Phone now: $it") }

@@ -13,7 +13,7 @@ import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.mutablePreferencesOf
 import com.dd3boh.lastfm.LastFm
 import com.dd3boh.lastfm.LastFmException
-import com.dd3boh.outertune.BuildConfig
+import dev.ztune.app.BuildConfig
 import com.dd3boh.outertune.constants.LastFmActAsEndedKey
 import com.dd3boh.outertune.constants.LastFmRefusedAtKey
 import com.dd3boh.outertune.constants.LastFmScrobbleKey

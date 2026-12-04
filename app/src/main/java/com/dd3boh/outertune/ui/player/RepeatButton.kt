@@ -27,7 +27,7 @@ import androidx.compose.ui.unit.dp
 import androidx.media3.common.Player.REPEAT_MODE_ALL
 import androidx.media3.common.Player.REPEAT_MODE_OFF
 import androidx.media3.common.Player.REPEAT_MODE_ONE
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.constants.Unreleased
 import androidx.compose.ui.graphics.painter.Painter
 

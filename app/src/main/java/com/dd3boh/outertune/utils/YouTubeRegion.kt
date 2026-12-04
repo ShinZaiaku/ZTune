@@ -9,7 +9,7 @@ package com.dd3boh.outertune.utils
 import android.content.Context
 import android.os.SystemClock
 import android.telephony.TelephonyManager
-import com.dd3boh.outertune.BuildConfig
+import dev.ztune.app.BuildConfig
 import com.zionhuang.innertube.YouTube
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow

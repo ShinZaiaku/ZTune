@@ -2440,7 +2440,7 @@ object YTPlayerUtils {
     }
 
     /** Prints what YouTube offered and what was taken. Debug only; four tiers, three outcomes. */
-    private val TRACE_FORMATS = com.dd3boh.outertune.BuildConfig.DEBUG
+    private val TRACE_FORMATS = dev.ztune.app.BuildConfig.DEBUG
 
     private fun findFormat(
         playerResponse: PlayerResponse,

@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2026 InterTune
+ * Copyright (C) 2026 ZTune
  *
  * SPDX-License-Identifier: GPL-3.0
  */
@@ -226,8 +226,8 @@ class LibraryImportTest {
         }
         val backup = zipped.toByteArray()
 
-        session.open { LibraryImport.Picked("InterTune_26_20261128.backup", backup) }
-        var state = withTimeout(10_000) { session.state.first { it.fileName == "InterTune_26_20261128.backup" && it.stage == Stage.FAILED } }
+        session.open { LibraryImport.Picked("ZTune_26_20261128.backup", backup) }
+        var state = withTimeout(10_000) { session.state.first { it.fileName == "ZTune_26_20261128.backup" && it.stage == Stage.FAILED } }
         assertEquals(ImportParse.Problem.BACKUP, state.problem)
 
         // Past what is read of a file, as a large library's backup is: the start of its zip still says what it is.

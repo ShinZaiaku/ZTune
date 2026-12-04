@@ -6,7 +6,7 @@
 
 package com.dd3boh.outertune.playback
 
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.playback.downloadManager.DownloadsSimpleLook
 import com.dd3boh.outertune.ui.screens.settings.SETTINGS_INDEX
 import com.dd3boh.outertune.ui.screens.walkthrough.NEW_THINGS

@@ -19,7 +19,7 @@ import java.io.File
 import javax.xml.parsers.DocumentBuilderFactory
 
 /**
- * "Open links in InterTune": the release app, a Preview and a Debug build all declared the same
+ * "Open links in ZTune": the release app, a Preview and a Debug build all declared the same
  * links on MainActivity, and Android handed each link to one of them with no way to choose from
  * inside the app. The links now sit on a small activity of their own (OpenLinksActivity), which
  * hands them to MainActivity and that the app enables and disables itself (OpenLinks). This holds
@@ -55,9 +55,9 @@ class OpenLinksTest {
             )
         }
 
-    private val main = manifest.getElementsByTagName("activity").elements().single { it.getAttribute("android:name") == ".MainActivity" }
+    private val main = manifest.getElementsByTagName("activity").elements().single { it.getAttribute("android:name") == "com.dd3boh.outertune.MainActivity" }
     private val aliases = manifest.getElementsByTagName("activity-alias").elements()
-    private val links = manifest.getElementsByTagName("activity").elements().single { it.getAttribute("android:name") == ".OpenLinksActivity" }
+    private val links = manifest.getElementsByTagName("activity").elements().single { it.getAttribute("android:name") == "com.dd3boh.outertune.OpenLinksActivity" }
     private val onMain = filtersOf(main)
     private val onLinks = filtersOf(links)
 
@@ -89,7 +89,8 @@ class OpenLinksTest {
     fun `the code switches the activity the manifest declares`() {
         val gradle = File("build.gradle.kts").readText()
         val namespace = Regex("""namespace = "([\w.]+)"""").find(gradle)!!.groupValues[1]
-        assertEquals(namespace + links.getAttribute("android:name"), OpenLinks.COMPONENT)
+        assertEquals("dev.ztune.app", namespace)
+        assertEquals(links.getAttribute("android:name"), OpenLinks.COMPONENT)
         assertTrue(File("src/main/java/" + OpenLinks.COMPONENT.replace('.', '/') + ".kt").isFile)
     }
 

@@ -1,7 +1,7 @@
 package com.dd3boh.outertune.utils
 
 import android.content.Context
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import android.net.Uri
 import com.dd3boh.outertune.db.entities.AlbumEntity
 import com.dd3boh.outertune.db.entities.ArtistEntity

@@ -131,7 +131,7 @@ class RecapCoverLookTest {
 
     @Test
     fun `two pages one after the other never share a paper, a whole countdown from one album included`() {
-        val fixed = listOf(RecapInk.Lemon, RecapInk.Red, RecapInk.Cream, RecapInk.Ink, RecapInk.Mint, RecapInk.Lilac).map { it.toArgb() }
+        val fixed = listOf(RecapInk.Lemon, RecapInk.Purple, RecapInk.Cream, RecapInk.Ink, RecapInk.Mint, RecapInk.Lilac).map { it.toArgb() }
         val checked = palettes + fixed.map { intArrayOf(it, argb(30, 60, 200), argb(250, 250, 250)) }
         for (main in checked) for (album in listOf(null, "album")) {
             val pages = papers(slides(album)) { main }

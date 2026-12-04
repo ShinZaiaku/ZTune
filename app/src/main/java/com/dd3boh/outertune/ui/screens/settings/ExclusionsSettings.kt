@@ -36,7 +36,7 @@ import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.navigation.NavController
 import com.dd3boh.outertune.LocalPlayerAwareWindowInsets
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.constants.Unreleased
 import com.dd3boh.outertune.db.entities.RecommendationExclusion
 import com.dd3boh.outertune.ui.component.ColumnWithContentPadding

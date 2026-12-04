@@ -11,7 +11,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.navigation.NavController
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.mix.edit.Preset
 import com.dd3boh.outertune.mix.edit.SongPair
 import com.dd3boh.outertune.mix.pill.MixRowLine

@@ -8,7 +8,7 @@ package com.dd3boh.outertune.ui.player
 
 import androidx.compose.ui.graphics.Color
 import androidx.media3.common.Player
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue

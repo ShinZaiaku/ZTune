@@ -33,7 +33,7 @@ class RecapThanksLanguagesTest {
             val title = Regex("""<string name="recap_thanks_title">(.+?)</string>""").find(text)?.groupValues?.get(1).orEmpty()
             val words = Regex("""<string name="recap_thanks_words">(.+?)</string>""").find(text)?.groupValues?.get(1).orEmpty()
             assertTrue(lang, title.isNotBlank())
-            assertTrue(lang, "InterTune" in words && words.length > 90)
+            assertTrue(lang, "ZTune" in words && words.length > 90)
             assertFalse("$lang: a long dash", "—" in words || "–" in words)
             // Kept out of the files Weblate writes, so a sync never drops it.
             for (weblate in listOf("strings-ot.xml", "strings.xml")) {

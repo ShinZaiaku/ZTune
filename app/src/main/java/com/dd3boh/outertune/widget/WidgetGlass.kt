@@ -14,7 +14,7 @@ import android.graphics.RectF
 import android.util.Log
 import android.util.LruCache
 import androidx.annotation.DrawableRes
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.google.material.color.hct.Hct
 import kotlin.math.roundToInt
 import kotlin.math.sqrt

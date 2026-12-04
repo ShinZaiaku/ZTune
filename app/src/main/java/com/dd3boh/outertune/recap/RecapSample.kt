@@ -14,7 +14,7 @@ import android.content.IntentFilter
 import android.util.Log
 import androidx.core.content.ContextCompat
 import androidx.datastore.preferences.core.edit
-import com.dd3boh.outertune.BuildConfig
+import dev.ztune.app.BuildConfig
 import com.dd3boh.outertune.constants.EndReason
 import com.dd3boh.outertune.constants.PlayOrigin
 import com.dd3boh.outertune.constants.RecapPopUpShownKey
@@ -50,7 +50,7 @@ import kotlin.random.Random
  * A made-up year of listening, to look at the Recap on an emulator, whose own install has next to
  * no history. A debug build only, and only from adb:
  *
- *     adb shell am broadcast -a dev.skye.intertune.debug.RECAP_SAMPLE -p dev.skye.intertune.debug [--ez reveal true] [--ez open true] [--ez long true]
+ *     adb shell am broadcast -a dev.ztune.app.debug.RECAP_SAMPLE -p dev.ztune.app.debug [--ez reveal true] [--ez open true] [--ez long true]
  *
  * With `--es note "<text>|<text>"` instead, it only seals those texts as last year's notes to this
  * year's Recap (RecapNote), a day apart up to a year ago today, and opens the Recap with open: the

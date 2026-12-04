@@ -11,7 +11,7 @@ import android.os.Build
 import android.text.format.DateFormat
 import androidx.core.app.NotificationManagerCompat
 import com.dd3boh.outertune.MainActivity
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.constants.SleepTimerDefaults
 import java.util.Date
 

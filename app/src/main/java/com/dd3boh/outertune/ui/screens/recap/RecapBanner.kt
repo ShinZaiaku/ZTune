@@ -32,11 +32,11 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.em
 import androidx.compose.ui.unit.sp
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.recap.RecapDoor
 
 /**
- * "Your InterTune Recap" at the top of Settings, the Stats page and Home, in the Recap's own
+ * "Your ZTune Recap" at the top of Settings, the Stats page and Home, in the Recap's own
  * colours, each from its reveal day for a season of its own (rememberRecapInSettings,
  * rememberRecapInStats, rememberRecapOnHome): the way back to it after its pop-up. [year] is the
  * one on show. A tap opens it full screen, as it opened the first time. Given
@@ -84,7 +84,7 @@ fun RecapBanner(year: Int, modifier: Modifier = Modifier, onNotes: (() -> Unit)?
             Text(
                 year.toString(),
                 style = TextStyle(
-                    brush = Brush.horizontalGradient(listOf(Color(0xFFFFB3B5), Color.White, RecapRed)),
+                    brush = Brush.horizontalGradient(listOf(Color(0xFFC9B5E8), Color.White, RecapPurple)),
                     fontSize = 40.sp,
                     fontWeight = FontWeight.Black,
                     letterSpacing = (-0.04).em,

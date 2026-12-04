@@ -8,7 +8,7 @@ package com.dd3boh.outertune.recap
 
 import android.content.Context
 import androidx.datastore.preferences.core.edit
-import com.dd3boh.outertune.BuildConfig
+import dev.ztune.app.BuildConfig
 import com.dd3boh.outertune.constants.RecapOpenedHereKey
 import com.dd3boh.outertune.constants.RecapRevealedEarlyKey
 import com.dd3boh.outertune.constants.RecapToldKey

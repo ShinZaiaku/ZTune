@@ -339,6 +339,6 @@ class AdaptiveSkipSimilarTest {
 
     @Test
     fun `the flag is the debug builds' only`() {
-        assertEquals(com.dd3boh.outertune.BuildConfig.PREVIEW_FEATURES, Unreleased.ADAPTIVE_SIMILAR)
+        assertEquals(dev.ztune.app.BuildConfig.PREVIEW_FEATURES, Unreleased.ADAPTIVE_SIMILAR)
     }
 }

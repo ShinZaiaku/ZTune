@@ -54,7 +54,7 @@ import androidx.compose.ui.unit.dp
 import androidx.core.net.toUri
 import androidx.documentfile.provider.DocumentFile
 import com.dd3boh.outertune.LocalDatabase
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.constants.AutoBackupEnabledKey
 import com.dd3boh.outertune.constants.AutoBackupFolderKey
 import com.dd3boh.outertune.constants.AutoBackupIntervalHoursKey
@@ -729,7 +729,7 @@ internal val KeepQuestionSaver = Saver<Pair<Int, AutoBackupPolicy.KeepChange>?, 
  *
  * The provider's display name when it will give one. When it will not, which happens the moment
  * the folder is deleted or its card is pulled out, the path inside the tree id still reads as a
- * folder to a person: "primary:Backups/InterTune" is where they put it. What it showed before in
+ * folder to a person: "primary:Backups/ZTune" is where they put it. What it showed before in
  * that case was the raw content uri, which is a string nobody should have to read.
  */
 private fun folderLabel(context: Context, uri: String): String {

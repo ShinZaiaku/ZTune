@@ -61,7 +61,7 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.compose.LocalLifecycleOwner
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.constants.ContentCountryKey
 import com.dd3boh.outertune.constants.ContentLanguageKey
 import com.dd3boh.outertune.constants.CountryCodeToName
@@ -633,7 +633,7 @@ fun ColumnScope.ShareLinksFrag() {
 }
 
 /**
- * "Open links in InterTune": whether this install takes the YouTube Music and intertune.app links
+ * "Open links in ZTune": whether this install takes the YouTube Music and intertune.app links
  * tapped in other apps (OpenLinks). Off, they go to whatever else can open them, such as a Preview
  * installed beside the release. The row reads the system's own state each time the screen is
  * drawn or comes back to the front and writes it without restarting the app, so it holds no

@@ -10,7 +10,7 @@ import android.content.Context
 import android.os.Build
 import android.util.Log
 import androidx.datastore.preferences.core.edit
-import com.dd3boh.outertune.BuildConfig
+import dev.ztune.app.BuildConfig
 import com.dd3boh.outertune.constants.Polls
 import com.dd3boh.outertune.constants.UsageCountEnabledKey
 import com.dd3boh.outertune.constants.UsageCountIdKey

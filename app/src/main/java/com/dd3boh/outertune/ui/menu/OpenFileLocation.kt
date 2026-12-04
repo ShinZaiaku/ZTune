@@ -17,7 +17,7 @@ import android.os.Build
 import android.os.Parcelable
 import android.os.StrictMode
 import android.provider.DocumentsContract
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.utils.Toaster
 import com.dd3boh.outertune.utils.shareSheet
 import java.io.File

@@ -9,7 +9,7 @@ package com.dd3boh.outertune.utils
 import android.content.Context
 import android.util.Log
 import androidx.datastore.preferences.core.edit
-import com.dd3boh.outertune.BuildConfig
+import dev.ztune.app.BuildConfig
 import com.dd3boh.outertune.constants.AnnouncementsEnabledKey
 import com.dd3boh.outertune.constants.AnsweredPollIdsKey
 import com.dd3boh.outertune.constants.CachedPollsJsonKey
@@ -61,7 +61,7 @@ import javax.inject.Singleton
  *    a follow-up question's picks go in that same event, as "<optionId>/<followUpOptionId>"
  *  - on first opening a poll or an announcement, one POST carrying its id, its text, whether it
  *    was a poll or an announcement, and the app version: once per install, never again for it
- *  - on first opening a year's InterTune Recap, the same POST with "recap" for what it was
+ *  - on first opening a year's ZTune Recap, the same POST with "recap" for what it was
  *    ([recapOpened], [RecapCount]): once per install for each year, only with Count this install on
  * No account, no device id, no install id, no library, nothing derived from the hardware. Umami
  * works out its own visitor figure server side from a rotating hash it computes itself, so the app
@@ -428,7 +428,7 @@ class PollChecker @Inject constructor(
     }
 
     /**
-     * Counts the first opening of a year's InterTune Recap, once per install, exactly as [viewed]
+     * Counts the first opening of a year's ZTune Recap, once per install, exactly as [viewed]
      * counts a banner's: the same event, the same four fields ([RecapCount]), no id, the same fixed
      * User-Agent, written down before it is sent.
      *

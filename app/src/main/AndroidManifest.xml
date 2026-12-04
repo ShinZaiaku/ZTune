@@ -81,7 +81,7 @@
       fails with "Permission denied" until music access is allowed again (#298).
     -->
     <application
-        android:name=".App"
+        android:name="com.dd3boh.outertune.App"
         android:requestLegacyExternalStorage="@bool/request_legacy_storage"
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
@@ -104,7 +104,7 @@
              on each of those, it lost whatever was open or half done (a dialog, lines being picked,
              a video being made). Its layouts follow the window's size as it changes. -->
         <activity
-            android:name=".MainActivity"
+            android:name="com.dd3boh.outertune.MainActivity"
             android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation"
             android:exported="true"
             android:launchMode="singleTask"
@@ -199,7 +199,7 @@
           OpenLinksTest holds the two together.
         -->
         <activity
-            android:name=".OpenLinksActivity"
+            android:name="com.dd3boh.outertune.OpenLinksActivity"
             android:enabled="true"
             android:exported="true"
             android:excludeFromRecents="true"
@@ -289,14 +289,14 @@
         <!-- Covers for Android Auto, which loads pictures from a content address and not from the web. Read only,
              and open to the car, which holds no permission of ours to ask for. -->
         <provider
-            android:name=".playback.AutoArtProvider"
+            android:name="com.dd3boh.outertune.playback.AutoArtProvider"
             android:authorities="${applicationId}.autoart"
             android:exported="true"
             tools:ignore="ExportedContentProvider" />
 
         <!-- The settings Android Auto opens from the cog over the app's tabs. It lets in a car's own software only. -->
         <service
-            android:name=".playback.AutoSettingsService"
+            android:name="com.dd3boh.outertune.playback.AutoSettingsService"
             android:enabled="${carScreens}"
             android:exported="true"
             tools:ignore="ExportedService">
@@ -308,13 +308,13 @@
 
         <!-- The car's tap on that cog, with a refusal of the screen caught instead of crashing (AutoSettingsLink). -->
         <receiver
-            android:name=".playback.AutoSettingsReceiver"
+            android:name="com.dd3boh.outertune.playback.AutoSettingsReceiver"
             android:enabled="${carScreens}"
             android:exported="false" />
 
         <!-- The app's own screens in a car that draws a music app from templates (AutoCar). -->
         <service
-            android:name=".playback.AutoCarService"
+            android:name="com.dd3boh.outertune.playback.AutoCarService"
             android:enabled="${carScreens}"
             android:exported="true"
             tools:ignore="ExportedService">
@@ -330,7 +330,7 @@
             android:value="6" />
 
         <provider
-            android:name=".utils.SharedFileProvider"
+            android:name="com.dd3boh.outertune.utils.SharedFileProvider"
             android:authorities="${applicationId}.FileProvider"
             android:exported="false"
             android:grantUriPermissions="true">
@@ -340,7 +340,7 @@
         </provider>
 
         <service
-            android:name=".playback.MusicService"
+            android:name="com.dd3boh.outertune.playback.MusicService"
             android:exported="true"
             android:foregroundServiceType="mediaPlayback"
             tools:ignore="ExportedService">
@@ -359,7 +359,7 @@
              of its own: the launcher opens it with CLEAR_TASK, which in the app's task closed the app's
              own screen behind it (seen 27 Oct 2026). -->
         <activity
-            android:name=".widget.WidgetConfigActivity"
+            android:name="com.dd3boh.outertune.widget.WidgetConfigActivity"
             android:taskAffinity=""
             android:enabled="true"
             android:excludeFromRecents="true"
@@ -372,7 +372,7 @@
         </activity>
 
         <receiver
-            android:name=".widget.MusicWidgetReceiver"
+            android:name="com.dd3boh.outertune.widget.MusicWidgetReceiver"
             android:enabled="true"
             android:exported="false"
             android:label="@string/widget_label">
@@ -389,7 +389,7 @@
           receiver for MEDIA_BUTTON and throws on two.
         -->
         <receiver
-            android:name=".playback.ResumingMediaButtonReceiver"
+            android:name="com.dd3boh.outertune.playback.ResumingMediaButtonReceiver"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MEDIA_BUTTON" />
@@ -403,7 +403,7 @@
           nuisance: an app recording a room should always be visible and stoppable.
         -->
         <service
-            android:name=".recognition.RecognitionService"
+            android:name="com.dd3boh.outertune.recognition.RecognitionService"
             android:exported="false"
             android:foregroundServiceType="microphone|mediaProjection" />
 
@@ -415,7 +415,7 @@
           and the tap did nothing.
         -->
         <service
-            android:name=".recognition.PhoneSongTileService"
+            android:name="com.dd3boh.outertune.recognition.PhoneSongTileService"
             android:enabled="@bool/phone_song_tile_offered"
             android:exported="true"
             android:icon="@drawable/ic_recognise_phone"
@@ -429,7 +429,7 @@
                 android:value="false" />
         </service>
         <activity
-            android:name=".recognition.PhoneListenActivity"
+            android:name="com.dd3boh.outertune.recognition.PhoneListenActivity"
             android:exported="false"
             android:excludeFromRecents="true"
             android:noHistory="false"
@@ -443,7 +443,7 @@
           where the permission is asked and the run can be seen and stopped.
         -->
         <service
-            android:name=".recognition.RecognitionTileService"
+            android:name="com.dd3boh.outertune.recognition.RecognitionTileService"
             android:exported="true"
             android:icon="@drawable/ic_recognise"
             android:label="@string/recognition_room_tile"
@@ -460,7 +460,7 @@
           panel and starts the one tapped (recognition/RecognitionChoiceTileService).
         -->
         <service
-            android:name=".recognition.RecognitionChoiceTileService"
+            android:name="com.dd3boh.outertune.recognition.RecognitionChoiceTileService"
             android:exported="true"
             android:icon="@drawable/ic_recognise_ask"
             android:label="@string/recognise"
@@ -474,7 +474,7 @@
         </service>
 
         <receiver
-            android:name=".widget.RecognitionWidgetReceiver"
+            android:name="com.dd3boh.outertune.widget.RecognitionWidgetReceiver"
             android:exported="false"
             android:label="@string/recognise">
             <intent-filter>
@@ -486,7 +486,7 @@
         </receiver>
 
         <service
-            android:name=".playback.ExoDownloadService"
+            android:name="com.dd3boh.outertune.playback.ExoDownloadService"
             android:exported="false"
             android:foregroundServiceType="dataSync">
             <intent-filter>
@@ -501,7 +501,7 @@
             in the foreground once the person has left it. Started and stopped by the app alone.
         -->
         <service
-            android:name=".playback.downloadManager.ConvertHoldService"
+            android:name="com.dd3boh.outertune.playback.downloadManager.ConvertHoldService"
             android:exported="false"
             android:foregroundServiceType="dataSync" />
 

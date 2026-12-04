@@ -24,7 +24,7 @@ import coil3.fetch.Fetcher
 import coil3.fetch.ImageFetchResult
 import coil3.key.Keyer
 import coil3.request.Options
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import javax.inject.Inject
 
 /**

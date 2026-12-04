@@ -21,7 +21,7 @@ import androidx.core.app.NotificationCompat
 import androidx.core.content.IntentCompat
 import androidx.core.content.getSystemService
 import androidx.media3.common.Player
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 
 /**
  * A service that a media button starts with nothing in the player meets Android's demand for the

@@ -9,7 +9,7 @@ package com.dd3boh.outertune.utils
 import android.content.Context
 import androidx.datastore.preferences.core.Preferences
 import com.dd3boh.lastfm.LastFmException
-import com.dd3boh.outertune.BuildConfig
+import dev.ztune.app.BuildConfig
 import com.dd3boh.outertune.constants.LastFmActAsEndedKey
 import com.dd3boh.outertune.constants.LastFmRefusedAtKey
 

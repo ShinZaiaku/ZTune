@@ -6,6 +6,8 @@
 
 package com.dd3boh.outertune.playback.sabr
 
+import dev.ztune.app.BuildConfig
+
 import com.dd3boh.outertune.sabr.SabrFile
 import kotlinx.coroutines.flow.emptyFlow
 import org.junit.Assert.assertEquals

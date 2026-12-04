@@ -13,7 +13,7 @@ import android.net.Uri
 import android.os.ParcelFileDescriptor
 import android.webkit.MimeTypeMap
 import androidx.documentfile.provider.DocumentFile
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.cast.CastReader
 import com.dd3boh.outertune.cast.CastSong
 import com.dd3boh.outertune.cast.StreamCastReader

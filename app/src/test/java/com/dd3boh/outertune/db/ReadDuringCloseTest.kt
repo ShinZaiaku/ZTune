@@ -164,6 +164,6 @@ class ReadDuringCloseTest {
     }
 
     private companion object {
-        const val PATH = "/data/user/0/dev.skye.intertune/databases/song.db"
+        const val PATH = "/data/user/0/dev.ztune.app/databases/song.db"
     }
 }

@@ -122,7 +122,7 @@ class PlaylistCoversTest {
         assertFalse(PlaylistCovers.isPhoto(""))
         assertFalse(PlaylistCovers.isPhoto("https://lh3.googleusercontent.com/cover=w544-h544-l90-rj"))
         assertFalse(PlaylistCovers.isPhoto("/storage/emulated/0/Music/Album/cover.jpg"))
-        assertFalse(PlaylistCovers.isPhoto("/data/user/0/dev.skye.intertune/files/playlist-covers/LPx-1.jpg"))
+        assertFalse(PlaylistCovers.isPhoto("/data/user/0/dev.ztune.app/files/playlist-covers/LPx-1.jpg"))
     }
 
     @Test

@@ -51,7 +51,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.navigation.NavController
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.constants.EqualizerEnabledKey
 import com.dd3boh.outertune.constants.EqualizerGainsKey
 import com.dd3boh.outertune.constants.EqualizerHeadphoneKey

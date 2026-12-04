@@ -9,7 +9,7 @@ package com.dd3boh.outertune.recognition
 import kotlinx.coroutines.currentCoroutineContext
 import kotlinx.coroutines.ensureActive
 import kotlinx.coroutines.withContext
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import android.Manifest
 import android.util.Log
 import dagger.hilt.android.qualifiers.ApplicationContext

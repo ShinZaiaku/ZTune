@@ -6,7 +6,7 @@
 
 package com.dd3boh.outertune.ui.screens.mix
 
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.mix.pill.PlainReason
 import com.dd3boh.outertune.ui.screens.settings.SETTINGS_INDEX
 import com.dd3boh.outertune.ui.screens.walkthrough.Tour

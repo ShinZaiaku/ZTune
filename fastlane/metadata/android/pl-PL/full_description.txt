@@ -1,4 +1,4 @@
-<p><i>InterTune</i> to fork projektu <a href="https://github.com">OuterTune</a>, który sam jest forkiem <a href="https://github.com">InnerTune</a>. Działa zarówno jako lokalny odtwarzacz multimediów, jak i klient YouTube Music.</p>
+<p><i>ZTune</i> to niezależny fork oparty na InterTune i projekcie <a href="https://github.com">OuterTune</a>, który sam jest forkiem <a href="https://github.com">InnerTune</a>. Działa zarówno jako lokalny odtwarzacz multimediów, jak i klient YouTube Music.</p>
 
 <p><br><b>Funkcje:</b></p>
 <ul>
@@ -39,4 +39,4 @@
 <li>Coś nie działa? Zgłoś błąd w aplikacji (Ustawienia -&gt; O info -&gt; Prześlij raport o błędzie) lub na <a href="https://github.com">GitHubie</a>.</li>
 </ul>
 
-<p><br>InterTune nie jest powiązane, sponsorowane ani wspierane przez Google lub YouTube.</p>
+<p><br>ZTune nie jest powiązane, sponsorowane ani wspierane przez Google lub YouTube.</p>

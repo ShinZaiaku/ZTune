@@ -116,7 +116,11 @@ class AppLanguageTest {
             writers += name
             assertTrue("$name writes words but does not wrap its context", "attachBaseContext" in text && "AppLanguage.wrap(" in text)
         }
-        assertTrue(writers.toString(), writers.containsAll(listOf(".MainActivity", ".widget.WidgetConfigActivity", ".recognition.PhoneListenActivity")))
+        assertTrue(writers.toString(), writers.containsAll(listOf(
+            "com.dd3boh.outertune.MainActivity",
+            "com.dd3boh.outertune.widget.WidgetConfigActivity",
+            "com.dd3boh.outertune.recognition.PhoneListenActivity",
+        )))
     }
 
     @Test

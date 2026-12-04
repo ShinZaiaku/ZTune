@@ -17,8 +17,8 @@ import android.widget.Toast
 import androidx.core.content.getSystemService
 import androidx.datastore.preferences.core.edit
 import androidx.media3.common.Player
-import com.dd3boh.outertune.BuildConfig
-import com.dd3boh.outertune.R
+import dev.ztune.app.BuildConfig
+import dev.ztune.app.R
 import com.dd3boh.outertune.cast.CastDevice
 import com.dd3boh.outertune.cast.CastFarewell
 import com.dd3boh.outertune.cast.CastLinkException
@@ -459,12 +459,12 @@ class CastSession(
      */
     private class StayAwake(context: Context) {
         private val wake = context.getSystemService<PowerManager>()
-            ?.newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "InterTune:cast")
+            ?.newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "ZTune:cast")
             ?.apply { setReferenceCounted(false) }
 
         @Suppress("DEPRECATION") // FULL_LOW_LATENCY is API 29; this is what ExoPlayer uses too.
         private val wifi = context.applicationContext.getSystemService<WifiManager>()
-            ?.createWifiLock(WifiManager.WIFI_MODE_FULL_HIGH_PERF, "InterTune:cast")
+            ?.createWifiLock(WifiManager.WIFI_MODE_FULL_HIGH_PERF, "ZTune:cast")
             ?.apply { setReferenceCounted(false) }
 
         /** Takes both, or renews them; the wake lock ends by itself after [HOLD_MS] if never renewed. */

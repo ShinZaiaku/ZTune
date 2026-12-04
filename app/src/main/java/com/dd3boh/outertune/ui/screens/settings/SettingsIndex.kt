@@ -16,7 +16,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.layout.onSizeChanged
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.constants.ENABLE_FFMETADATAEX
 import com.dd3boh.outertune.constants.Unreleased
 import com.dd3boh.outertune.playback.downloadManager.DownloadsSimpleLook
@@ -548,14 +548,14 @@ internal const val APP_NAME_IN_TITLE = "%1\$s"
  * [SettingEntry.there], and the screens of the list themselves, by their names.
  *
  * @param text a string resource as the app writes it now
- * @param appName the app's own name in this build (InterTune, InterTune Preview, InterTune Debug),
+ * @param appName the app's own name in this build (ZTune, ZTune Preview, ZTune Debug),
  *   put in where a title has [APP_NAME_IN_TITLE], so that it is searched and shown as the row is.
  */
 internal class SettingsSearchIndex(
     entries: List<SettingEntry>,
     categories: List<SettingsCategory>,
     text: (Int) -> String,
-    appName: String = "InterTune",
+    appName: String = "ZTune",
 ) {
     private class Item(val entry: SettingEntry?, val route: String, val title: String, val place: String, val searchable: Searchable)
 
@@ -633,7 +633,7 @@ internal class SettingsSearchIndex(
 
     companion object {
         /** In the app's language now, under [appName] where a title names the app. */
-        fun of(text: (Int) -> String, engine: Boolean = Unreleased.ENGINE, appName: String = "InterTune") =
+        fun of(text: (Int) -> String, engine: Boolean = Unreleased.ENGINE, appName: String = "ZTune") =
             SettingsSearchIndex(SETTINGS_INDEX, settingsGroups(engine).flatten(), text, appName)
     }
 }

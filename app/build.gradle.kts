@@ -45,11 +45,11 @@ fun service(key: String): String =
     servicesProperties.getProperty(key)?.takeIf { it.isNotBlank() } ?: localProperties.getProperty(key, "")
 
 android {
-    namespace = "com.dd3boh.outertune"
+    namespace = "dev.ztune.app"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "dev.skye.intertune"
+        applicationId = "dev.ztune.app"
         minSdk = 24
         targetSdk = 36
         versionCode = 105
@@ -157,7 +157,7 @@ android {
             manifestPlaceholders["carScreens"] = "false"
             // The widget's settings: a dialog. Where Unreleased.WIDGET_ON_WALLPAPER is on (every build with
             // the preview features), a full window over the wallpaper; a dialog there lets the home screen show through.
-            manifestPlaceholders["widgetConfigTheme"] = "@style/Theme.InterTune.WidgetConfig"
+            manifestPlaceholders["widgetConfigTheme"] = "@style/Theme.ZTune.WidgetConfig"
             // What is held back in Unreleased.kt is off. BuildConfig.PREVIEW_FEATURES, and not BuildConfig.DEBUG, is
             // what a held-back flag reads: DEBUG says the build is debuggable, which the Tester app no longer is.
             buildConfigField("boolean", "PREVIEW_FEATURES", "false")
@@ -167,7 +167,7 @@ android {
             // Pixel 5's, 22 Nov 2026): -PdebugAppSuffix=.walk installs it beside that app. ".debug" otherwise.
             applicationIdSuffix = providers.gradleProperty("debugAppSuffix").orNull ?: ".debug"
             manifestPlaceholders["carScreens"] = "true"
-            manifestPlaceholders["widgetConfigTheme"] = "@style/Theme.InterTune.WidgetConfig.Wallpaper"
+            manifestPlaceholders["widgetConfigTheme"] = "@style/Theme.ZTune.WidgetConfig.Wallpaper"
             // The builds that show what is held back (Unreleased.kt): this one, the preview and the beta type. Each type
             // says it itself, so that none depends on what initWith copies from another.
             buildConfigField("boolean", "PREVIEW_FEATURES", "true")
@@ -242,7 +242,7 @@ android {
         variant.outputs
             .map { it as com.android.build.gradle.internal.api.BaseVariantOutputImpl }
             .forEach { output ->
-                var outputFileName = "InterTune-${variant.versionName}-${output.baseName}-${output.versionCode}.apk"
+                var outputFileName = "ZTune-${variant.versionName}-${output.baseName}-${output.versionCode}.apk"
                 output.outputFileName = outputFileName
             }
     }

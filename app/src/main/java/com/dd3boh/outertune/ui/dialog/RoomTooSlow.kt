@@ -10,7 +10,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.res.stringResource
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 
 /**
  * A guest behind the room on a line that can't keep up (TogetherSession's DataWait): said in one plain line, in place of

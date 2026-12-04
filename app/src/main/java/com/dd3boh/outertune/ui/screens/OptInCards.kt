@@ -45,7 +45,7 @@ import com.dd3boh.outertune.utils.InstallSource
 import com.dd3boh.outertune.utils.installSource
 import com.dd3boh.outertune.LocalPollChecker
 import com.dd3boh.outertune.LocalUpdateChecker
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.constants.AnnouncementsEnabledKey
 import com.dd3boh.outertune.constants.AutoInstallUpdatesKey
 import com.dd3boh.outertune.constants.PollsEnabledKey
@@ -115,7 +115,7 @@ fun UpdateOptInCard() {
                     fontWeight = FontWeight.Bold,
                 )
                 Text(
-                    // The default copy opens with "InterTune is not on an app store", which stops
+                    // The default copy opens with "ZTune is not on an app store", which stops
                     // being true the moment somebody installs it from one. Asking an F-Droid user
                     // to accept a GitHub updater on that reasoning is asking them to agree to
                     // something false.

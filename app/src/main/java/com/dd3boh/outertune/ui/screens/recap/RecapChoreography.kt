@@ -23,7 +23,7 @@ import com.dd3boh.outertune.ui.screens.recap.RecapInk.Mint
 import com.dd3boh.outertune.ui.screens.recap.RecapInk.Orange
 import com.dd3boh.outertune.ui.screens.recap.RecapInk.Pink
 import com.dd3boh.outertune.ui.screens.recap.RecapInk.Plum
-import com.dd3boh.outertune.ui.screens.recap.RecapInk.Red
+import com.dd3boh.outertune.ui.screens.recap.RecapInk.Purple
 import com.dd3boh.outertune.ui.screens.recap.RecapInk.Sky
 import com.dd3boh.outertune.ui.screens.recap.RecapInk.Sun
 import com.dd3boh.outertune.ui.screens.recap.RecapInk.Tomato

@@ -9,7 +9,7 @@ package com.dd3boh.outertune.ui.screens.walkthrough
 import androidx.compose.foundation.relocation.BringIntoViewRequester
 import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.unit.IntSize
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.ui.screens.Screens
 import org.junit.After
 import org.junit.Assert.assertEquals

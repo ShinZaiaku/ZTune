@@ -18,7 +18,7 @@ import java.io.File
 class TurningKeepsTheScreenTest {
 
     private val mainActivity: String = File("src/main/AndroidManifest.xml").readText()
-        .substringAfter("android:name=\".MainActivity\"")
+        .substringAfter("android:name=\"com.dd3boh.outertune.MainActivity\"")
         .substringBefore(">")
 
     @Test

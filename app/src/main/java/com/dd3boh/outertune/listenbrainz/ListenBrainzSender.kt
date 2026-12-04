@@ -12,7 +12,7 @@ import androidx.datastore.preferences.core.edit
 import com.dd3boh.listenbrainz.ListenBrainz
 import com.dd3boh.listenbrainz.ListenBrainzException
 import com.dd3boh.listenbrainz.models.TokenCheck
-import com.dd3boh.outertune.BuildConfig
+import dev.ztune.app.BuildConfig
 import com.dd3boh.outertune.constants.Links
 import com.dd3boh.outertune.constants.ListenBrainzAccountRefusedKey
 import com.dd3boh.outertune.constants.ListenBrainzRefusedAtKey
@@ -190,7 +190,7 @@ class ListenBrainzSender @Inject constructor(
         private const val TAG = "ListenBrainz"
 
         /** The name ListenBrainz knows this app by: its User-Agent, each listen's player and client. A fork puts its own here. */
-        const val CLIENT_NAME = "InterTune"
+        const val CLIENT_NAME = "ZTune"
 
         /** A failure in a few words for the log. A ListenBrainzException's text never holds the token. */
         fun said(e: Throwable): String = when (e) {

@@ -64,7 +64,7 @@ import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.emptyPreferences
 import com.dd3boh.outertune.LocalPollChecker
 import com.dd3boh.outertune.LocalUpdateChecker
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.constants.AnnouncementsEnabledKey
 import com.dd3boh.outertune.constants.PollsEnabledKey
 import com.dd3boh.outertune.utils.dataStore

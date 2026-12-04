@@ -40,7 +40,7 @@ import coil3.imageLoader
 import coil3.request.ImageRequest
 import coil3.request.allowHardware
 import coil3.toBitmap
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.utils.coilCoroutine
 import kotlinx.coroutines.withContext
 import kotlin.math.ceil
@@ -55,7 +55,7 @@ internal object RecapInk {
     val Ink = Color(0xFF17131F)
     val Cream = Color(0xFFFFF4E2)
     val White = Color(0xFFFFFCF5)
-    val Red = Color(0xFFED5564)
+    val Purple = Color(0xFF4B2E83)
     val Blue = Color(0xFF3346FF)
     val Lemon = Color(0xFFFFE34A)
     val Pink = Color(0xFFFF6AB1)
@@ -75,8 +75,8 @@ internal object RecapInk {
     val NightPill = Color(0xFF2A2433)
 }
 
-/** InterTune's mark: the play button on its red disc, as the launcher icon has it. */
-val RecapRed = Color(0xFFED5564)
+/** The app's play mark, as the launcher icon has it. */
+val RecapPurple = Color(0xFF4B2E83)
 
 /**
  * A slide's colours: its paper, the words on it, the quieter words, an accent and the words on
@@ -101,10 +101,10 @@ internal val COUNTDOWN_COLOURS = listOf(
     CountdownColours(RecapInk.Tomato, listOf(RecapInk.Lemon, RecapInk.Cream), RecapInk.Plum, RecapInk.Sky, RecapInk.Plum),
 )
 
-/** The start screen's paper: the app's own red. */
-internal val START_PAPER = SlidePaper(RecapInk.Red, RecapInk.Ink, RecapInk.Ink, RecapInk.Cream)
+/** The start screen's paper: the app's own purple. */
+internal val START_PAPER = SlidePaper(RecapInk.Purple, RecapInk.Ink, RecapInk.Ink, RecapInk.Cream)
 
-/** Each slide's colour pair: one loud paper each, the thank-you page in the app's red. */
+/** Each slide's colour pair: one loud paper each, the thank-you page in the app's purple. */
 internal fun paperOf(kind: SlideKind, step: Int = 0): SlidePaper = with(RecapInk) {
     when (kind) {
         SlideKind.SINCE -> SlidePaper(Blue, Cream, Lemon, Ink, listOf(Lemon, Pink))
@@ -118,7 +118,7 @@ internal fun paperOf(kind: SlideKind, step: Int = 0): SlidePaper = with(RecapInk
         SlideKind.STREAK -> SlidePaper(Mint, Ink, Violet, Cream)
         SlideKind.WEEK -> SlidePaper(Tomato, Ink, Lemon, Ink, listOf(Lemon, Plum))
         SlideKind.ARTISTS -> SlidePaper(Plum, Cream, Lemon, Ink, listOf(Pink, Lemon))
-        SlideKind.ONLY_HERE -> SlidePaper(Red, Ink, Cream, Ink, listOf(Cream, Lemon))
+        SlideKind.ONLY_HERE -> SlidePaper(Purple, Ink, Cream, Ink, listOf(Cream, Lemon))
         // Lilac, not the mock's mint: it can come right after the streak's mint when there is no artists slide.
         SlideKind.WHERE_FROM -> SlidePaper(Lilac, Ink, Plum, Cream, listOf(Lemon, Plum))
         SlideKind.SKIPPED -> SlidePaper(Lemon, Ink, Plum, Cream, listOf(Tomato, Sky))
@@ -127,7 +127,7 @@ internal fun paperOf(kind: SlideKind, step: Int = 0): SlidePaper = with(RecapInk
         SlideKind.NUMBER_ONE -> SlidePaper(Ink, Cream, Lemon, Ink, listOf(Lemon, Pink))
         SlideKind.CARD -> SlidePaper(Cream, Ink, Ink, Cream, listOf(Blue, Lemon))
         SlideKind.NOTE_WRITE -> SlidePaper(Lemon, Ink, Plum, Cream, listOf(Plum, Sky))
-        SlideKind.THANKS -> SlidePaper(Red, Ink, Ink, Cream, listOf(Pink, Lemon))
+        SlideKind.THANKS -> SlidePaper(Purple, Ink, Ink, Cream, listOf(Pink, Lemon))
     }
 }
 
@@ -222,7 +222,7 @@ class RecapCovers(private val context: Context) {
 /** The mark: [size] across. */
 @Composable
 fun RecapMark(size: Dp, modifier: Modifier = Modifier) {
-    Box(modifier.size(size).clip(CircleShape).background(RecapRed), contentAlignment = Alignment.Center) {
+    Box(modifier.size(size).clip(CircleShape).background(RecapPurple), contentAlignment = Alignment.Center) {
         Image(painterResource(R.drawable.launcher_foreground), null, Modifier.fillMaxSize())
     }
 }
@@ -234,7 +234,7 @@ fun BrandBackdrop(modifier: Modifier = Modifier) {
         drawRect(Color(0xFF170E10))
         drawRect(
             Brush.radialGradient(
-                listOf(Color(0x9EED5564), Color(0x00ED5564)),
+                listOf(Color(0x9E4B2E83), Color(0x004B2E83)),
                 center = Offset(size.width * 0.18f, size.height * 0.08f),
                 radius = size.maxDimension * 0.6f,
             )

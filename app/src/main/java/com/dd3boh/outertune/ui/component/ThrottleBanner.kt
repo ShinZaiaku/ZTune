@@ -32,7 +32,7 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.repeatOnLifecycle
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.utils.Throttle
 import kotlinx.coroutines.delay
 import kotlin.math.ceil

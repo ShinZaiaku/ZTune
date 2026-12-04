@@ -44,7 +44,7 @@ import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.recap.RecapPlaylist
 import com.dd3boh.outertune.recap.RecapShown
 import com.dd3boh.outertune.utils.mayPushToYouTube

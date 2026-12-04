@@ -186,7 +186,7 @@ class CoverAccentTest {
 
     private companion object {
         /** DefaultThemeColor, which is a Compose colour and so not for a test without Android. */
-        const val DefaultThemeColorArgb = 0xFFED5564.toInt()
+        const val DefaultThemeColorArgb = 0xFF4B2E83.toInt()
     }
 
     // The colour to paint something in, the widget's background.

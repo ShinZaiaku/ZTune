@@ -7,7 +7,7 @@
 package com.dd3boh.outertune.ui.screens.walkthrough
 
 import androidx.compose.runtime.saveable.SaverScope
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

@@ -27,7 +27,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import androidx.navigation.NavController
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.engine.CountForm
 import com.dd3boh.outertune.engine.countForm
 import com.dd3boh.outertune.ui.component.ColumnWithContentPadding
@@ -81,7 +81,7 @@ fun RecommendationsDataSettings(
         } else {
             val stamp = java.time.LocalDateTime.now()
                 .format(java.time.format.DateTimeFormatter.ofPattern("yyyyMMddHHmmss"))
-            exportEngineLauncher.launch("InterTune_engine_$stamp.json")
+            exportEngineLauncher.launch("ZTune_engine_$stamp.json")
         }
     }
 

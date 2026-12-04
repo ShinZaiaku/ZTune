@@ -9,6 +9,8 @@
 
 package com.dd3boh.outertune
 
+import dev.ztune.app.BuildConfig
+
 import com.dd3boh.outertune.recap.RecapAlert
 import com.dd3boh.outertune.ui.component.Haptics
 import com.dd3boh.outertune.utils.AppLanguage
@@ -26,6 +28,7 @@ import com.dd3boh.outertune.widget.MusicWidget
 import com.dd3boh.outertune.widget.RecognitionWidgetReceiver
 import com.dd3boh.outertune.widget.WidgetEntryPoint
 import dagger.hilt.android.EntryPointAccessors
+import dev.ztune.app.R
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.catch
 import kotlinx.coroutines.flow.combine

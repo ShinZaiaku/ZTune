@@ -9,7 +9,7 @@ package com.dd3boh.outertune.utils.potoken
 import android.content.Context
 import android.hardware.camera2.CameraCharacteristics
 import android.hardware.camera2.CameraManager
-import com.dd3boh.outertune.BuildConfig
+import dev.ztune.app.BuildConfig
 import java.io.File
 
 /**
@@ -25,7 +25,7 @@ internal object CameraLookup {
 
     /**
      * The debug app alone can be told to take the cameras away, to see BotGuard answer without them on any device:
-     * `adb shell run-as dev.skye.intertune.debug touch files/po-token-no-cameras`.
+     * `adb shell run-as dev.ztune.app.debug touch files/po-token-no-cameras`.
      */
     const val NO_CAMERAS_FILE = "po-token-no-cameras"
 

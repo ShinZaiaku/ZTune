@@ -50,7 +50,7 @@ import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
 import androidx.compose.ui.window.DialogWindowProvider
 import androidx.core.view.WindowCompat
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.constants.RecapRevealedEarlyKey
 import com.dd3boh.outertune.recap.RecapNote
 import com.dd3boh.outertune.recap.RecapNotesOpen
@@ -169,7 +169,7 @@ private fun SealedLine(row: NotesShelf.Sealed, paper: SlidePaper) {
             .background(RecapInk.White, shape)
             .padding(horizontal = 18.dp, vertical = 16.dp),
     ) {
-        Box(Modifier.size(34.dp).background(RecapRed, RoundedCornerShape(50)), contentAlignment = Alignment.Center) {
+        Box(Modifier.size(34.dp).background(RecapPurple, RoundedCornerShape(50)), contentAlignment = Alignment.Center) {
             Icon(Icons.Rounded.Lock, null, tint = RecapInk.Cream, modifier = Modifier.size(18.dp))
         }
         Spacer(Modifier.width(14.dp))

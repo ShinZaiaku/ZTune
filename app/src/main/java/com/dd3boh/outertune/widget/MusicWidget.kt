@@ -67,7 +67,7 @@ import androidx.glance.text.FontWeight
 import androidx.glance.text.Text
 import androidx.glance.text.TextStyle
 import androidx.glance.unit.ColorProvider
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.constants.Unreleased
 import com.dd3boh.outertune.widget.WidgetLayout.COVER_GAP_DP
 import com.dd3boh.outertune.widget.WidgetLayout.PANE_GAP_DP

@@ -96,6 +96,7 @@ import androidx.compose.ui.util.lerp
 import com.dd3boh.outertune.constants.AppBarHeight
 import com.dd3boh.outertune.constants.BackAnimationsKey
 import com.dd3boh.outertune.utils.rememberPreference
+import dev.ztune.app.R
 import kotlinx.coroutines.launch
 import kotlin.coroutines.cancellation.CancellationException
 import kotlin.math.max

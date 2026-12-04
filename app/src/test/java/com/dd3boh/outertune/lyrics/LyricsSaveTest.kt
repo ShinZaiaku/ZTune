@@ -13,7 +13,7 @@ import java.io.File
 
 /**
  * Save beside Share in the lyrics card dialog (asked for on 2 Nov 2026): the picture or the video
- * kept on the phone instead of sent. Straight into Pictures/InterTune or Movies/InterTune from
+ * kept on the phone instead of sent. Straight into Pictures/ZTune or Movies/ZTune from
  * Android 10, through the system's own save screen before that.
  */
 class LyricsSaveTest {
@@ -21,8 +21,8 @@ class LyricsSaveTest {
 
     @Test
     fun `pictures and videos each go to a folder of the app's own`() {
-        assertEquals("Pictures/InterTune", LyricsSave.place(video = false))
-        assertEquals("Movies/InterTune", LyricsSave.place(video = true))
+        assertEquals("Pictures/ZTune", LyricsSave.place(video = false))
+        assertEquals("Movies/ZTune", LyricsSave.place(video = true))
     }
 
     @Test

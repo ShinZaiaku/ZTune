@@ -59,7 +59,7 @@ import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
 import androidx.core.content.getSystemService
 import com.dd3boh.outertune.LocalPlayerConnection
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.cast.CastAddress
 import com.dd3boh.outertune.cast.CastDevice
 import com.dd3boh.outertune.cast.CastDiscovery

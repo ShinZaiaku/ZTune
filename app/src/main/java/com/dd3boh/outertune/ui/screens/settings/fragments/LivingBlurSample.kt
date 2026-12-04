@@ -52,7 +52,7 @@ import androidx.compose.ui.unit.dp
 import coil3.compose.AsyncImage
 import com.dd3boh.outertune.LocalDatabase
 import com.dd3boh.outertune.LocalPlayerConnection
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.constants.LivingColours
 import com.dd3boh.outertune.constants.PlayOrigin
 import com.dd3boh.outertune.db.MusicDatabase

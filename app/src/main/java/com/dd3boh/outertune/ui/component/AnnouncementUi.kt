@@ -72,7 +72,7 @@ import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
 import coil3.compose.AsyncImage
 import com.dd3boh.outertune.utils.CheckedPictures
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.utils.Announcement
 import com.dd3boh.outertune.utils.AnnouncementAction
 import com.dd3boh.outertune.utils.AnnouncementText

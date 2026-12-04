@@ -14,7 +14,7 @@ import android.media.AudioRecord
 import android.media.MediaRecorder
 import android.util.Log
 import androidx.annotation.RequiresPermission
-import com.dd3boh.outertune.BuildConfig
+import dev.ztune.app.BuildConfig
 import com.dd3boh.outertune.fingerprint.SIGNATURE_SAMPLE_RATE_HZ
 import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.Dispatchers
@@ -261,7 +261,7 @@ class MicrophoneListener @Inject constructor(
      * and the app cannot read it):
      *
      *     ffmpeg -i song.mp3 -ac 1 -ar 16000 -f s16le room.pcm
-     *     adb shell run-as dev.skye.intertune.debug sh -c 'cat > files/room.pcm' < room.pcm
+     *     adb shell run-as dev.ztune.app.debug sh -c 'cat > files/room.pcm' < room.pcm
      *
      * Delete it (run-as ... rm files/room.pcm) to have the microphone back. A release build never looks.
      */

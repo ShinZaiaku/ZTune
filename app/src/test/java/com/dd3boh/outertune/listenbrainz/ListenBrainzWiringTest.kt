@@ -108,7 +108,7 @@ class ListenBrainzWiringTest {
     @Test
     fun `the app says who it is, as ListenBrainz requires`() {
         assertTrue("ListenBrainz.App(CLIENT_NAME, BuildConfig.VERSION_NAME, Links.REPO)" in sender)
-        assertTrue("const val CLIENT_NAME = \"InterTune\"" in sender)
+        assertTrue("const val CLIENT_NAME = \"ZTune\"" in sender)
     }
 
     @Test

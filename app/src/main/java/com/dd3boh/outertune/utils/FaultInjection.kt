@@ -8,7 +8,7 @@ package com.dd3boh.outertune.utils
 
 import android.content.Context
 import android.util.Log
-import com.dd3boh.outertune.BuildConfig
+import dev.ztune.app.BuildConfig
 import okhttp3.Interceptor
 import okhttp3.Protocol
 import okhttp3.Response

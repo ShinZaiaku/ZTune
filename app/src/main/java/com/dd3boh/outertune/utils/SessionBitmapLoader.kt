@@ -30,7 +30,7 @@ import coil3.request.SuccessResult
 import coil3.request.allowHardware
 import coil3.size.Precision
 import coil3.toBitmap
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.ui.utils.artSizeBucket
 import com.dd3boh.outertune.ui.utils.coverAddresses
 import com.dd3boh.outertune.ui.utils.coverSide

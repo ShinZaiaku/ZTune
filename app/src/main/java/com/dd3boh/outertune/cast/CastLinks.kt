@@ -7,7 +7,7 @@
 package com.dd3boh.outertune.cast
 
 import android.net.Network
-import com.dd3boh.outertune.BuildConfig
+import dev.ztune.app.BuildConfig
 import com.dd3boh.outertune.constants.Unreleased
 import kotlinx.coroutines.CoroutineScope
 import javax.net.SocketFactory

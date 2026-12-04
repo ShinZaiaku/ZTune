@@ -18,7 +18,7 @@ import java.util.Date
  * and the updater's copies are the same app, and a report did not say which one it was about.
  */
 class InstalledFromTest {
-    private val own = "dev.skye.intertune"
+    private val own = "dev.ztune.app"
     private fun from(installer: String?, initiator: String? = null) = installedFrom(installer, initiator, own)
 
     @Test
@@ -32,9 +32,9 @@ class InstalledFromTest {
 
     @Test
     fun `the app's own updater says the copy came from GitHub`() {
-        assertEquals("InterTune's updater, from GitHub", from(own))
+        assertEquals("ZTune's updater, from GitHub", from(own))
         // A debug or preview build is its own package, and updates itself the same way.
-        assertEquals("InterTune's updater, from GitHub", installedFrom("dev.skye.intertune.debug", null, "dev.skye.intertune.debug"))
+        assertEquals("ZTune's updater, from GitHub", installedFrom("dev.ztune.app.debug", null, "dev.ztune.app.debug"))
     }
 
     @Test
@@ -54,16 +54,16 @@ class InstalledFromTest {
     @Test
     fun `a phone maker's installer may have done the updater's install, so it is not called by hand`() {
         // HyperOS names its own for the updater's installs too (#67, 31 Oct 2026).
-        assertEquals("a file, or InterTune's updater through com.miui.packageinstaller", from("com.miui.packageinstaller"))
+        assertEquals("a file, or ZTune's updater through com.miui.packageinstaller", from("com.miui.packageinstaller"))
     }
 
     @Test
     fun `a copy the updater noted is the updater's, whatever Android names`() {
         fun byUpdater(installer: String?) = installedFrom(installer, installer, own, byUpdater = true)
-        assertEquals("InterTune's updater, from GitHub", byUpdater(own))
-        assertEquals("InterTune's updater, from GitHub", byUpdater(null))
-        assertEquals("InterTune's updater, from GitHub, through com.miui.packageinstaller", byUpdater("com.miui.packageinstaller"))
-        assertEquals("InterTune's updater, from GitHub, through com.google.android.packageinstaller", byUpdater("com.google.android.packageinstaller"))
+        assertEquals("ZTune's updater, from GitHub", byUpdater(own))
+        assertEquals("ZTune's updater, from GitHub", byUpdater(null))
+        assertEquals("ZTune's updater, from GitHub, through com.miui.packageinstaller", byUpdater("com.miui.packageinstaller"))
+        assertEquals("ZTune's updater, from GitHub, through com.google.android.packageinstaller", byUpdater("com.google.android.packageinstaller"))
     }
 
     @Test
@@ -107,7 +107,7 @@ class InstalledFromTest {
         // The same app, or the phone's installer doing the work for it, adds nothing.
         assertEquals("F-Droid", from("org.fdroid.fdroid", "org.fdroid.fdroid"))
         assertEquals("F-Droid", from("org.fdroid.fdroid", "com.google.android.packageinstaller"))
-        assertEquals("InterTune's updater, from GitHub", from(own, own))
+        assertEquals("ZTune's updater, from GitHub", from(own, own))
         assertEquals("a file, installed by hand", from("com.google.android.packageinstaller", "com.google.android.packageinstaller"))
         assertEquals("a file, installed by hand", from(null, "com.google.android.packageinstaller"))
     }
@@ -117,7 +117,7 @@ class InstalledFromTest {
         val lines = List(200) { "10-13 18:00:00.000 D/MusicService( 6711): line $it of what led up to it" } +
             "10-13 18:44:40.811 E/MusicService( 6711): it failed"
         val report = ProblemLog.report(ProblemLog.excerpt(lines), build = "b", device = "d", installedFrom = "F-Droid")
-        assertEquals(listOf("InterTune b", "d", "Installed from: F-Droid", "The last fault and what led up to it:"), report.lines().take(4))
+        assertEquals(listOf("ZTune b", "d", "Installed from: F-Droid", "The last fault and what led up to it:"), report.lines().take(4))
         val cut = ProblemLog.fitted(report, 1500)
         assertTrue(cut.length <= 1500)
         assertEquals(report.lines().take(4) + "(the earlier lines are left out)", cut.lines().take(5))

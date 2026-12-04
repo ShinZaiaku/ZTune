@@ -6,6 +6,8 @@
 
 package com.dd3boh.outertune.recognition
 
+import dev.ztune.app.R
+
 import android.annotation.SuppressLint
 import android.content.Context
 import android.content.Intent

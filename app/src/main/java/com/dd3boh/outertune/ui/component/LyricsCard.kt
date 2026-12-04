@@ -96,7 +96,7 @@ import com.dd3boh.outertune.LocalBatteryMode
 import com.dd3boh.outertune.LocalPlayerConnection
 import com.dd3boh.outertune.lyrics.LyricsSave
 import com.dd3boh.outertune.playback.BatteryUse
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.constants.DEFAULT_PLAYER_BACKGROUND
 import com.dd3boh.outertune.constants.LivingColours
 import com.dd3boh.outertune.constants.LivingColoursKey
@@ -162,7 +162,7 @@ object LyricsCard {
     const val COVER_PX = 336
 
     /** The app's own name, the same from every build: a preview's name is not one to send round. */
-    private const val APP_NAME = "InterTune"
+    private const val APP_NAME = "ZTune"
 
     /** How long a card stays in the cache: an app it was sent to may still be reading it a while after. */
     private const val KEPT_MS = 60L * 60 * 1000
@@ -449,7 +449,7 @@ fun LyricsCardDialog(lines: List<String>, song: MediaMetadata, video: LyricsVide
         }
     }
 
-    /** The picture kept on the phone: straight into Pictures/InterTune, or where the save screen says. */
+    /** The picture kept on the phone: straight into Pictures/ZTune, or where the save screen says. */
     fun savePicture() {
         val ready = card ?: return
         val name = LyricsShare.fileName(song.title)
@@ -464,7 +464,7 @@ fun LyricsCardDialog(lines: List<String>, song: MediaMetadata, video: LyricsVide
         }
     }
 
-    /** The video, once it is made: shared, or with [keep] saved on the phone instead (Movies/InterTune, or where the save screen says). */
+    /** The video, once it is made: shared, or with [keep] saved on the phone instead (Movies/ZTune, or where the save screen says). */
     fun makeVideo(clip: LyricsVideoPlan.Clip, keep: Boolean = false) {
         val service = playerConnection?.service ?: return
         made = 0f
@@ -530,7 +530,7 @@ fun LyricsCardDialog(lines: List<String>, song: MediaMetadata, video: LyricsVide
             TextButton(onClick = { making?.cancel() ?: onDismiss() }) {
                 Text(stringResource(android.R.string.cancel))
             }
-            // Kept on the phone instead of sent: Pictures/InterTune or Movies/InterTune.
+            // Kept on the phone instead of sent: Pictures/ZTune or Movies/ZTune.
             TextButton(
                 enabled = making == null && (if (asVideo) still != null else card != null),
                 onClick = {

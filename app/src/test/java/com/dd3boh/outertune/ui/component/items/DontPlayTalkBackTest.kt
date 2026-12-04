@@ -6,6 +6,8 @@
 
 package com.dd3boh.outertune.ui.component.items
 
+import dev.ztune.app.R
+
 import androidx.compose.ui.Modifier
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotSame

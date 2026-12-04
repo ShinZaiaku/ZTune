@@ -71,8 +71,8 @@ import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.unit.dp
 import androidx.core.net.toUri
 import com.dd3boh.outertune.utils.BuiltInKeys
-import com.dd3boh.outertune.BuildConfig
-import com.dd3boh.outertune.R
+import dev.ztune.app.BuildConfig
+import dev.ztune.app.R
 import com.dd3boh.outertune.constants.Links
 import com.dd3boh.outertune.constants.ReportWayKey
 import com.dd3boh.outertune.constants.Unreleased
@@ -381,7 +381,7 @@ fun ProblemReportDialog(
                     enabled = text != null,
                     onClick = {
                         context.getSystemService(ClipboardManager::class.java)
-                            ?.setPrimaryClip(ClipData.newPlainText("InterTune log", text.orEmpty()))
+                            ?.setPrimaryClip(ClipData.newPlainText("ZTune log", text.orEmpty()))
                         // Android 13 and later show their own confirmation for every copy.
                         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU) {
                             Toaster.show(context, R.string.problem_report_copied, Toast.LENGTH_SHORT)
@@ -467,7 +467,7 @@ internal fun SentDialog(sent: ReportRelay.Outcome.Sent, onDismiss: () -> Unit) {
         },
         dismissButton = {
             TextButton(onClick = {
-                context.getSystemService(ClipboardManager::class.java)?.setPrimaryClip(ClipData.newPlainText("InterTune report", sent.url))
+                context.getSystemService(ClipboardManager::class.java)?.setPrimaryClip(ClipData.newPlainText("ZTune report", sent.url))
                 // Android 13 and later show their own confirmation for every copy.
                 if (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU) {
                     Toaster.show(context, R.string.problem_report_copied, Toast.LENGTH_SHORT)

@@ -32,7 +32,7 @@ import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.dp
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.playback.downloadManager.DownloadFolderState
 import com.dd3boh.outertune.playback.downloadManager.DownloadsSimpleLook
 import com.dd3boh.outertune.ui.component.PreferenceEntry
@@ -81,7 +81,7 @@ internal fun WhereDownloadsGoRow(
         modifier = Modifier.tourTarget(Tour.SETTING_DOWNLOAD_FOLDER).settingRow(R.string.dl_simple_where_title),
         title = { Text(stringResource(R.string.dl_simple_where_title)) },
         icon = { Icon(Icons.Rounded.Folder, null) },
-        // "Inside the app • 5 songs • 23 MB", or "Music/InterTune • 5 songs" once a folder holds them.
+        // "Inside the app • 5 songs • 23 MB", or "Music/ZTune • 5 songs" once a folder holds them.
         description = when {
             folder == null -> joinByBullet(
                 stringResource(R.string.dl_simple_where_inside),

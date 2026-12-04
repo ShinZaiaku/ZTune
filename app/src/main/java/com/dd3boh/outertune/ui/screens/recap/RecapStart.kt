@@ -50,7 +50,7 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.em
 import androidx.compose.ui.unit.sp
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import kotlin.math.roundToInt
 
 /** The covers stuck round the start screen: middle x, middle y and size in the design's 414 by 736, and their tilt. */

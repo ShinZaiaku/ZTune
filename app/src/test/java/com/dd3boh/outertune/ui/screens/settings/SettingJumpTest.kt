@@ -135,14 +135,14 @@ class SettingJumpTest {
         // A choice is never a row of its own: that is what keeps a title that names one from being taken for the row.
         assertTrue(SettingJumps.CHOICES.none { choice -> SettingJumps.ROWS.any { it.first == choice.first } })
         for (choice in listOf(
-            com.dd3boh.outertune.R.string.recommendations_engine_title,
-            com.dd3boh.outertune.R.string.recommendations_row_try_both,
-            com.dd3boh.outertune.R.string.quick_picks_source_youtube,
-            com.dd3boh.outertune.R.string.quick_picks_source_library,
+            dev.ztune.app.R.string.recommendations_engine_title,
+            dev.ztune.app.R.string.recommendations_row_try_both,
+            dev.ztune.app.R.string.quick_picks_source_youtube,
+            dev.ztune.app.R.string.quick_picks_source_library,
         )) assertEquals(Jump(quickPicks.targetId!!, quickPicks.route!!), byTitle[choice])
         for (choice in listOf(
-            com.dd3boh.outertune.R.string.spatial_audio_headphones,
-            com.dd3boh.outertune.R.string.spatial_audio_surround,
+            dev.ztune.app.R.string.spatial_audio_headphones,
+            dev.ztune.app.R.string.spatial_audio_surround,
         )) assertEquals(Jump(spatial.targetId!!, spatial.route!!), byTitle[choice])
     }
 

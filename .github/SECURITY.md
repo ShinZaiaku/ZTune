@@ -3,7 +3,7 @@
 ## Which versions get fixes
 
 Only the latest release. Please update before you report, with Check for updates in Settings > Updates or
-from the [releases page](https://github.com/ItzSkyeYT/InterTune/releases/latest).
+from the [releases page](https://github.com/ShinZaiaku/ZTune/releases/latest).
 
 ## Reporting a security problem
 
@@ -16,5 +16,5 @@ What counts: anything in the app, or in InterTune's own services (intertune.app 
 it), that exposes someone's data, lets someone else act as them, or runs code it shouldn't. A problem
 in YouTube or another service the app talks to belongs to that service.
 
-A bug that isn't about security goes in an [issue](https://github.com/ItzSkyeYT/InterTune/issues/new/choose)
+A bug that isn't about security goes in an [issue](https://github.com/ShinZaiaku/ZTune/issues/new/choose)
 as usual.

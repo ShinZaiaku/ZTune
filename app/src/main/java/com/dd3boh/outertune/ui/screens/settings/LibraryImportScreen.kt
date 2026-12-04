@@ -73,7 +73,7 @@ import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.navigation.NavController
 import com.dd3boh.outertune.LocalPlayerAwareWindowInsets
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.migration.ImportParse
 import com.dd3boh.outertune.migration.ImportRun
 import com.dd3boh.outertune.migration.ImportSource

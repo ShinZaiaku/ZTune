@@ -10,7 +10,7 @@ import android.app.AlertDialog
 import android.os.Build
 import android.service.quicksettings.Tile
 import android.service.quicksettings.TileService
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 
 /**
  * "What's playing?" in Quick Settings, asking first which sound: a small question over the panel

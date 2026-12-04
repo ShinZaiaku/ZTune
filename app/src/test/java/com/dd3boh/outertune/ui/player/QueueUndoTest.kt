@@ -6,6 +6,8 @@
 
 package com.dd3boh.outertune.ui.player
 
+import dev.ztune.app.R
+
 import com.dd3boh.outertune.models.MediaMetadata
 import com.dd3boh.outertune.models.MultiQueueObject
 import com.dd3boh.outertune.ui.player.QueueUndo.Taken

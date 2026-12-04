@@ -1,12 +1,12 @@
 name: Tester report
-description: Something broke in an InterTune Tester build
+description: Something broke in a ZTune Tester build
 title: "[Tester] "
 labels: ["bug", "tester"]
 body:
   - type: markdown
     attributes:
       value: |
-        For testers of InterTune Tester builds. **Report a problem** on the app's Testers page
+        For testers of ZTune Tester builds. **Report a problem** on the app's Testers page
         (Settings > Testers) opens this form with the build, your tester number, the device and the
         log already in.
 

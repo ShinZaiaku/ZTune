@@ -7,7 +7,7 @@
 package com.dd3boh.outertune.utils
 
 import android.content.Context
-import com.dd3boh.outertune.BuildConfig
+import dev.ztune.app.BuildConfig
 import java.io.File
 import java.text.SimpleDateFormat
 import java.util.Date

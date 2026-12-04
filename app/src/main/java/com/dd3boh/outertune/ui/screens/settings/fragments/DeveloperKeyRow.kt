@@ -26,7 +26,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.input.PasswordVisualTransformation
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.together.DevBadge
 import com.dd3boh.outertune.together.DevKey
 import com.dd3boh.outertune.ui.component.PreferenceEntry

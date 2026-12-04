@@ -14,7 +14,7 @@ import java.util.Calendar
 import java.util.TimeZone
 
 /**
- * A report shared as a file (his yes of 2 Nov 2026: "InterTune-report.txt with Date+Time"):
+ * A report shared as a file (his yes of 2 Nov 2026: "ZTune-report.txt with Date+Time"):
  * Discord takes a file from anyone, where a long message wants Nitro.
  */
 class ReportFileTest {
@@ -27,13 +27,13 @@ class ReportFileTest {
             clear()
             set(2026, Calendar.NOVEMBER, 2, 18, 30, 45)
         }.timeInMillis
-        assertEquals("InterTune-report-2026-11-02-1830.txt", ReportFile.name(at))
+        assertEquals("ZTune-report-2026-11-02-1830.txt", ReportFile.name(at))
     }
 
     @Test
     fun `the name has nothing a file system or a chat app would refuse`() {
         val name = ReportFile.name(System.currentTimeMillis())
-        assertTrue(name, Regex("InterTune-report-\\d{4}-\\d{2}-\\d{2}-\\d{4}\\.txt").matches(name))
+        assertTrue(name, Regex("ZTune-report-\\d{4}-\\d{2}-\\d{2}-\\d{4}\\.txt").matches(name))
     }
 
     @Test

@@ -55,7 +55,7 @@ import androidx.media3.session.MediaConstants
 import androidx.media3.session.MediaController
 import androidx.media3.session.SessionCommand
 import androidx.media3.session.SessionToken
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.constants.Unreleased
 import com.dd3boh.outertune.utils.dataStore
 import com.google.common.util.concurrent.ListenableFuture

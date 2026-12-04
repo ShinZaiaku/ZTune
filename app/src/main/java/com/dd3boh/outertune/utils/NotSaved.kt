@@ -14,7 +14,7 @@ import android.util.Log
 import android.widget.Toast
 import androidx.datastore.preferences.core.MutablePreferences
 import androidx.datastore.preferences.core.edit
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import kotlin.coroutines.cancellation.CancellationException
 
 /**

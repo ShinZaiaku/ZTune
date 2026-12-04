@@ -42,7 +42,7 @@ import com.dd3boh.outertune.LocalBatteryMode
 import com.dd3boh.outertune.constants.MaxSongCacheSizeKey
 import com.dd3boh.outertune.playback.BatteryUse
 import com.dd3boh.outertune.utils.rememberNullablePreference
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.constants.CONTENT_TYPE_HEADER
 import com.dd3boh.outertune.constants.CONTENT_TYPE_SONG
 import com.dd3boh.outertune.models.toMediaMetadata

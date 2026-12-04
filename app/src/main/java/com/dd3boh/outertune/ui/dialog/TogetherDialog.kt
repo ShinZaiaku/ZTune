@@ -133,8 +133,8 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import coil3.compose.AsyncImage
 import com.dd3boh.outertune.LocalPlayerConnection
-import com.dd3boh.outertune.BuildConfig
-import com.dd3boh.outertune.R
+import dev.ztune.app.BuildConfig
+import dev.ztune.app.R
 import com.dd3boh.outertune.constants.TogetherNameKey
 import com.dd3boh.outertune.constants.TogetherRelaysKey
 import com.dd3boh.outertune.constants.Unreleased

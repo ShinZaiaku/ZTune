@@ -113,7 +113,7 @@ import com.dd3boh.outertune.LocalDownloadUtil
 import com.dd3boh.outertune.LocalPlayerAwareWindowInsets
 import com.dd3boh.outertune.LocalPlayerConnection
 import com.dd3boh.outertune.LocalSnackbarHostState
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.constants.SkipSilenceKey
 import com.dd3boh.outertune.db.entities.Song
 import com.dd3boh.outertune.mix.edit.LaneSet

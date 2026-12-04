@@ -20,19 +20,19 @@ import java.io.OutputStream
 
 /**
  * A lyrics card or video kept on the phone instead of sent: in its shared Pictures or Movies, in a
- * folder of InterTune's own, where the gallery finds it. Android 10 and up take it there without
+ * folder of ZTune's own, where the gallery finds it. Android 10 and up take it there without
  * any permission. Older ones would want the storage permission for that, which the app does not
  * ask for, so there the system's own save screen asks where it goes, and it is written where the
  * person picked ([intoPicked]).
  */
 object LyricsSave {
-    const val FOLDER = "InterTune"
+    const val FOLDER = "ZTune"
     const val TYPE_PICTURE = "image/png"
     const val TYPE_VIDEO = "video/mp4"
 
     /**
-     * Where it goes on Android 10 and up, as the gallery and the file apps show it: Pictures/InterTune,
-     * Movies/InterTune. The two folders are Environment.DIRECTORY_PICTURES and DIRECTORY_MOVIES,
+     * Where it goes on Android 10 and up, as the gallery and the file apps show it: Pictures/ZTune,
+     * Movies/ZTune. The two folders are Environment.DIRECTORY_PICTURES and DIRECTORY_MOVIES,
      * written out: those are not constants, and a test reads them as null.
      */
     fun place(video: Boolean): String = (if (video) "Movies" else "Pictures") + "/" + FOLDER

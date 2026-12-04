@@ -90,11 +90,11 @@ import androidx.media3.session.MediaLibraryService
 import androidx.media3.session.MediaSession
 import androidx.media3.session.SessionToken
 import com.dd3boh.outertune.MainActivity
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.constants.AudioDecoderKey
 import com.dd3boh.outertune.constants.AudioGaplessOffloadKey
 import com.dd3boh.outertune.constants.AudioNormalizationKey
-import com.dd3boh.outertune.BuildConfig
+import dev.ztune.app.BuildConfig
 import com.dd3boh.outertune.constants.AudioOffloadKey
 import com.dd3boh.outertune.constants.AudioQuality
 import com.dd3boh.outertune.constants.AudioQualityKey
@@ -7875,7 +7875,7 @@ class MusicService : MediaLibraryService(),
      * Debug app only, for trying Mix on a device from the shell, as a foreground service only the
      * shell can start this way:
      *
-     *     adb shell am start-foreground-service -n dev.skye.intertune.debug/com.dd3boh.outertune.playback.MusicService \
+     *     adb shell am start-foreground-service -n dev.ztune.app.debug/com.dd3boh.outertune.playback.MusicService \
      *         --es mixtrial "'play <id> <id>'"
      *
      * `play` plays those songs as the queue of a Mix playlist, `end <ms>` goes to that long before

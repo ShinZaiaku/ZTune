@@ -14,7 +14,7 @@ import android.graphics.drawable.ColorDrawable
 import android.os.Build
 import android.util.Log
 import androidx.annotation.ColorInt
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.constants.DarkMode
 
 /**

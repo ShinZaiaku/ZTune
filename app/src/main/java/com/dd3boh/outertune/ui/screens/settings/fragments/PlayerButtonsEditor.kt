@@ -78,7 +78,7 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.min
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.ui.player.MenuPlace
 import com.dd3boh.outertune.ui.player.PinMoves
 import com.dd3boh.outertune.ui.player.PinPlace

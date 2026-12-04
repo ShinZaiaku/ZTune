@@ -27,10 +27,10 @@ class WidgetConfigThemeTest {
     @Test
     fun `the activity takes the theme its build type names`() {
         val manifest = File("src/main/AndroidManifest.xml").readText()
-        val entry = manifest.substringAfter("android:name=\".widget.WidgetConfigActivity\"").substringBefore(">")
+        val entry = manifest.substringAfter("android:name=\"com.dd3boh.outertune.widget.WidgetConfigActivity\"").substringBefore(">")
         assertTrue("android:theme=\"\${widgetConfigTheme}\"" in entry)
-        assertTrue("@style/Theme.InterTune.WidgetConfig\"" in buildType("release"))
-        assertTrue("@style/Theme.InterTune.WidgetConfig.Wallpaper\"" in buildType("debug"))
+        assertTrue("@style/Theme.ZTune.WidgetConfig\"" in buildType("release"))
+        assertTrue("@style/Theme.ZTune.WidgetConfig.Wallpaper\"" in buildType("debug"))
         // Preview builds are made from debug, userdebug from release, so each keeps its own.
         assertTrue("initWith(getByName(\"debug\"))" in gradle.substringAfter("create(\"preview\")").substringBefore("\n        }"))
     }
@@ -45,11 +45,11 @@ class WidgetConfigThemeTest {
 
     @Test
     fun `the full window hides the home screen and shows the wallpaper`() {
-        val full = style("Theme.InterTune.WidgetConfig.Wallpaper")
+        val full = style("Theme.ZTune.WidgetConfig.Wallpaper")
         assertTrue("<item name=\"android:windowIsFloating\">false</item>" in full)
         assertTrue("<item name=\"android:windowIsTranslucent\">false</item>" in full)
         assertTrue("<item name=\"android:windowShowWallpaper\">true</item>" in full)
         assertTrue("<item name=\"android:windowBackground\">@android:color/transparent</item>" in full)
-        assertTrue("<item name=\"android:windowIsFloating\">true</item>" in style("Theme.InterTune.WidgetConfig"))
+        assertTrue("<item name=\"android:windowIsFloating\">true</item>" in style("Theme.ZTune.WidgetConfig"))
     }
 }

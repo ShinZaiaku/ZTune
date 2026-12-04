@@ -22,7 +22,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.viewinterop.AndroidView
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import kotlin.math.roundToInt
 
 /**

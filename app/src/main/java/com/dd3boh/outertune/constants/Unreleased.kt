@@ -6,7 +6,7 @@
 
 package com.dd3boh.outertune.constants
 
-import com.dd3boh.outertune.BuildConfig
+import dev.ztune.app.BuildConfig
 
 /**
  * Finished, on the branch, and not announced yet.
@@ -171,7 +171,7 @@ object Unreleased {
      * (WidgetConfigActivity.showWallpaperBehind). Written without a phone to look at it on: how
      * One UI draws it, in light and dark, is not known yet. When it is agreed: set this to true,
      * or delete it with the check that reads it and move the three window settings into
-     * Theme.InterTune.WidgetConfig.
+     * Theme.ZTune.WidgetConfig.
      */
     val WIDGET_ON_WALLPAPER = BuildConfig.PREVIEW_FEATURES
 

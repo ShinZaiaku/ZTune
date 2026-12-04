@@ -6,6 +6,8 @@
 
 package com.dd3boh.outertune.ui.screens.settings
 
+import dev.ztune.app.R
+
 import com.dd3boh.outertune.ui.screens.settings.fragments.SamplePlan
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

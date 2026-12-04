@@ -109,7 +109,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.em
 import androidx.compose.ui.unit.sp
 import coil3.compose.AsyncImage
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.recap.AutoFinds
 import com.dd3boh.outertune.recap.CountdownLine
 import com.dd3boh.outertune.recap.RecapSongShown

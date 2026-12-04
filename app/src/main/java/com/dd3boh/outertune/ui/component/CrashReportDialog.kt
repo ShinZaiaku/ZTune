@@ -45,8 +45,8 @@ import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.unit.dp
 import androidx.core.net.toUri
 import com.dd3boh.outertune.utils.BuiltInKeys
-import com.dd3boh.outertune.R
-import com.dd3boh.outertune.BuildConfig
+import dev.ztune.app.R
+import dev.ztune.app.BuildConfig
 import com.dd3boh.outertune.constants.Links
 import com.dd3boh.outertune.constants.DismissedUpdateCodeKey
 import com.dd3boh.outertune.constants.LastVersionCodeKey
@@ -245,7 +245,7 @@ fun CrashReportDialog() {
                 TextButton(
                     onClick = {
                         context.getSystemService(ClipboardManager::class.java)
-                            ?.setPrimaryClip(ClipData.newPlainText("InterTune crash", text))
+                            ?.setPrimaryClip(ClipData.newPlainText("ZTune crash", text))
                         // Android 13 and later show their own confirmation for every copy.
                         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU) {
                             Toaster.show(context, R.string.crash_report_copied, Toast.LENGTH_SHORT)

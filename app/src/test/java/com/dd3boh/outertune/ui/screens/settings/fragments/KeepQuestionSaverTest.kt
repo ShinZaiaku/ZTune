@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2026 InterTune
+ * Copyright (C) 2026 ZTune
  *
  * SPDX-License-Identifier: GPL-3.0
  */
@@ -30,7 +30,7 @@ class KeepQuestionSaverTest {
     @Test
     fun `a counted question comes back with the names it would delete`() {
         val question = 5 to KeepChange.AskCount(
-            listOf("InterTune_25_20260929224700.backup", "InterTune_25_20260929225000 (1).backup")
+            listOf("ZTune_25_20260929224700.backup", "ZTune_25_20260929225000 (1).backup")
         )
         assertEquals(question, roundTrip(question))
     }
@@ -48,9 +48,9 @@ class KeepQuestionSaverTest {
     @Test
     fun `what is kept is what a Bundle holds`() {
         // An ArrayList of the Keep and, for a counted question, an ArrayList of the names.
-        val counted = save(5 to KeepChange.AskCount(listOf("InterTune_25_20260929224700.backup")))
+        val counted = save(5 to KeepChange.AskCount(listOf("ZTune_25_20260929224700.backup")))
         assertNotNull(counted)
-        assertEquals(listOf(5, arrayListOf("InterTune_25_20260929224700.backup")), counted)
+        assertEquals(listOf(5, arrayListOf("ZTune_25_20260929224700.backup")), counted)
         assertTrue(counted!!.all { it is Serializable } && counted[1] is ArrayList<*>)
         assertEquals(arrayListOf<Any>(3), save(3 to KeepChange.AskUnknown))
     }

@@ -147,7 +147,7 @@ class RoomSettingsTest {
         assertTrue("description = stringResource(R.string.together_everyone_controls_explain)," in settings)
         assertTrue("explain = stringResource(R.string.together_everyone_controls_explain)," in sheet)
         val index = com.dd3boh.outertune.ui.screens.settings.SETTINGS_INDEX.filter { it.route == "settings/together" }.map { it.title }
-        assertTrue(com.dd3boh.outertune.R.string.together_everyone_controls in index)
+        assertTrue(dev.ztune.app.R.string.together_everyone_controls in index)
     }
 
     @Test

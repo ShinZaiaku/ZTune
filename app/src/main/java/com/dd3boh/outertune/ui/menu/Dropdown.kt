@@ -32,7 +32,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 
 data class DropdownItem(
     val title: String,

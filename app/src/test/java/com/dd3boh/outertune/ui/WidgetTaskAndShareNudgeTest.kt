@@ -16,7 +16,7 @@ class WidgetTaskAndShareNudgeTest {
     @Test
     fun `the widget's settings open in a task of their own`() {
         val manifest = File("src/main/AndroidManifest.xml").readText()
-        val entry = manifest.substringAfter("android:name=\".widget.WidgetConfigActivity\"").substringBefore(">")
+        val entry = manifest.substringAfter("android:name=\"com.dd3boh.outertune.widget.WidgetConfigActivity\"").substringBefore(">")
         assertTrue(entry.contains("android:taskAffinity=\"\""))
     }
 

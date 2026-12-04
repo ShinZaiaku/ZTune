@@ -1,6 +1,6 @@
 # Code of conduct
 
-InterTune is made in people's free time and used all over the world. This page says how we treat each other wherever the project lives: here on GitHub, on the Discord server, on Weblate, and in anything sent through intertune.app.
+ZTune is made in people's free time and used all over the world. This page says how we treat each other wherever the project lives: here on GitHub, on the Discord server, on Weblate, and in anything sent through intertune.app.
 
 ## Be kind
 

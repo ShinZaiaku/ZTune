@@ -59,10 +59,10 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.datastore.preferences.core.edit
-import com.dd3boh.outertune.BuildConfig
+import dev.ztune.app.BuildConfig
 import com.dd3boh.outertune.LocalDatabase
 import com.dd3boh.outertune.LocalPlayerConnection
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.constants.AudioGaplessOffloadKey
 import com.dd3boh.outertune.constants.AudioOffloadKey
 import com.dd3boh.outertune.constants.AutomixStyleKey
@@ -241,9 +241,9 @@ fun ColumnScope.DeveloperFrag(navController: NavController) {
             )
         }
         if (BuildConfig.PREVIEW_FEATURES && Unreleased.RECAP) {
-            // The InterTune Recap on demand, and its reveal day brought forward: see RecapCalendar.
+            // The ZTune Recap on demand, and its reveal day brought forward: see RecapCalendar.
             PreferenceEntry(
-                title = { Text("DEBUG: Open the InterTune Recap") },
+                title = { Text("DEBUG: Open the ZTune Recap") },
                 description = "This year's, from this phone's listening as it is now.",
                 icon = { Icon(Icons.Rounded.AutoAwesome, null) },
                 onClick = { RecapDoor.open(LocalDate.now().year) },

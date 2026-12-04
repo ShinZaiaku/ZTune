@@ -11,7 +11,7 @@ import android.content.pm.PackageManager
 import android.content.pm.Signature
 import android.os.Build
 import android.util.Log
-import com.dd3boh.outertune.BuildConfig
+import dev.ztune.app.BuildConfig
 import java.security.MessageDigest
 
 /**

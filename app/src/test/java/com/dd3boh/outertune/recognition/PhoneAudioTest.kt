@@ -64,7 +64,7 @@ class PhoneAudioTest {
         val manifest = source("AndroidManifest.xml")
         val tile = manifest.substring(manifest.indexOf("android:name=\".recognition.PhoneSongTileService\""))
         assertTrue("the tile is no longer the phone with the sound bars", "android:icon=\"@drawable/ic_recognise_phone\"" in tile.substring(0, tile.indexOf("</service>")))
-        val activity = manifest.substring(manifest.indexOf("android:name=\".recognition.PhoneListenActivity\""))
+        val activity = manifest.substring(manifest.indexOf("android:name=\"com.dd3boh.outertune.recognition.PhoneListenActivity\""))
         assertTrue("the question's screen can be opened by other apps", "android:exported=\"false\"" in activity.substring(0, activity.indexOf("/>")))
         val service = source("java/com/dd3boh/outertune/recognition/RecognitionService.kt")
         assertTrue("the song found no longer opens InterTune's search", "SystemSearch.searchLink(words)" in service)

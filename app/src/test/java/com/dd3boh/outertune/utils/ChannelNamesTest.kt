@@ -7,7 +7,7 @@
 package com.dd3boh.outertune.utils
 
 import com.dd3boh.outertune.recap.RecapAlert
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.playback.ExoDownloadService
 import com.dd3boh.outertune.playback.MusicService
 import com.dd3boh.outertune.playback.SleepTimerNotification

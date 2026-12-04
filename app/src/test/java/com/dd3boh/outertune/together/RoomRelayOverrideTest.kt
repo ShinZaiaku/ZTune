@@ -26,7 +26,7 @@ class RoomRelayOverrideTest {
         assertTrue("the override is read with no look at the build", gate > key && key >= 0)
         assertTrue(gate < relays.indexOf("?.split(','"))
         assertTrue("?: TogetherSession.PUBLIC_RELAYS" in relays)
-        assertTrue("import com.dd3boh.outertune.BuildConfig" in dialog)
+        assertTrue("import dev.ztune.app.BuildConfig" in dialog)
         // and it is the only place the key is read
         val sources = File("src/main/java").walkTopDown().filter { it.extension == "kt" }
         val readers = sources.filter { "[TogetherRelaysKey]" in it.readText() }.map { it.name }.toList()

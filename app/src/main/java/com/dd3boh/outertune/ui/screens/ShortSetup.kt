@@ -138,7 +138,7 @@ import androidx.navigation.NavController
 import androidx.navigation.navOptions
 import com.dd3boh.outertune.LocalPollChecker
 import com.dd3boh.outertune.LocalUpdateChecker
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.constants.AccountNameKey
 import com.dd3boh.outertune.constants.InnerTubeCookieKey
 import com.dd3boh.outertune.constants.OOBE_VERSION

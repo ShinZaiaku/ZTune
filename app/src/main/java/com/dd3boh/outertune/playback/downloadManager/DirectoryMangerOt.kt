@@ -306,7 +306,7 @@ class DownloadDirectoryManagerOt(private var context: Context, private var dir: 
 
     /**
      * A download folder of the phone's own storage, whose files' document ids are the folder's own id,
-     * "/" and their name ("primary:Music/InterTune/Song [id].mka"): [path] on the phone, [documentId]
+     * "/" and their name ("primary:Music/ZTune/Song [id].mka"): [path] on the phone, [documentId]
      * the folder's. Null for a folder of another provider, whose ids say nothing of a path.
      */
     private class FolderRoot(val dir: DocumentFile, val path: String, val documentId: String)
@@ -658,7 +658,7 @@ const val EXTERNAL_STORAGE_AUTHORITY = "com.android.externalstorage.documents"
 
 /**
  * The id of the document [relative] under the folder [folderId], as the phone's own storage names
- * them: "primary:Music/InterTune" and "Song [id].mka" make "primary:Music/InterTune/Song [id].mka",
+ * them: "primary:Music/ZTune" and "Song [id].mka" make "primary:Music/ZTune/Song [id].mka",
  * and a volume's top, "primary:", makes "primary:Song [id].mka".
  */
 fun childDocumentId(folderId: String, relative: String): String =

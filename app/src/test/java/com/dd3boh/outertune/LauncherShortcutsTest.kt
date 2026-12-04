@@ -16,7 +16,7 @@ import java.io.File
  *
  * Each build that installs under a package of its own carries its own shortcuts.xml, and nothing
  * else ties the actions in them to MainActivity's constants. The debug build's kept the actions
- * from before the rename to dev.skye.intertune, so its shortcuts opened the app and did nothing.
+ * from before the rename to dev.ztune.app, so its shortcuts opened the app and did nothing.
  */
 class LauncherShortcutsTest {
 

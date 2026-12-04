@@ -9,7 +9,7 @@ package com.dd3boh.outertune.utils
 import android.content.Context
 import android.util.Log
 import androidx.datastore.preferences.core.edit
-import com.dd3boh.outertune.BuildConfig
+import dev.ztune.app.BuildConfig
 import com.dd3boh.outertune.constants.DismissedUpdateCodeKey
 import com.dd3boh.outertune.constants.LastUpdateCheckKey
 import com.dd3boh.outertune.constants.LastAssetSizeKey

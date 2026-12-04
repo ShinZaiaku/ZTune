@@ -1,4 +1,4 @@
-<p><i>InterTune</i> is a fork of <a href="https://github.com/OuterTune/OuterTune">OuterTune</a>, which is itself a fork of <a href="https://github.com/z-huang/InnerTune">InnerTune</a>. It is both a local media player and a YouTube Music client.</p>
+<p><i>ZTune</i> is an independent fork based on InterTune and <a href="https://github.com/OuterTune/OuterTune">OuterTune</a>, which is itself a fork of <a href="https://github.com/z-huang/InnerTune">InnerTune</a>. It is both a local media player and a YouTube Music client.</p>
 
 <p><br><b>Features:</b></p>
 <ul>
@@ -37,4 +37,4 @@
 <li>Something not working? Please report it, from the app (Settings, About, Report a problem) or on <a href="https://github.com/ItzSkyeYT/InterTune/issues">GitHub</a>.</li>
 </ul>
 
-<p><br>InterTune is not affiliated with, sponsored by, or endorsed by Google or YouTube.</p>
+<p><br>ZTune is not affiliated with, sponsored by, or endorsed by Google or YouTube.</p>

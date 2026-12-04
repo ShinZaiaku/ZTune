@@ -56,7 +56,7 @@ import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.dd3boh.outertune.R
+import dev.ztune.app.R
 import com.dd3boh.outertune.mix.edit.Key as CurveKey
 import com.dd3boh.outertune.mix.edit.How
 import com.dd3boh.outertune.mix.edit.LaneId
