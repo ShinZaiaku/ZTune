@@ -5,7 +5,7 @@
 
 <img src="https://raw.githubusercontent.com/ItzSkyeYT/InterTune/visionos-fix/assets/intertune.svg" width="140" height="140" alt="InterTune">
 
-# InterTune
+# ZTune
 
 <sub>InnerTune ∩ OuterTune</sub>
 
